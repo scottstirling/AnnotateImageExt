@@ -170,7 +170,7 @@ Cr 168,118.825,-25.933333,5,,,,--,,,Trumpler 9,,,
 Cr 169,119.06625,-30.064167,8,,,,NGC 2489,,,,,,
 Cr 170,120.007083,-10.769722,8,,,10.6,NGC 2506,,,,,,
 Cr 171,120.199167,-19.050556,8,,,,NGC 2509,,,,,,
-Cr 172,119.529583,-60.753333,29,,,,NGC 2516,,,,,,
+Cr 172,119.529583,-60.753333,35,1.16666666666667,140,,NGC 2516,,Melotte 82,,Caldwell 96,Southern Beehive,"Collinder 172: O’Meara and Steinicke give diameter of 22’.  Skiff’s note in Archinal and Hynes (p. 69, Table 4.1, 2003) says “Too large to check.”  Melotte’s 60’ looks a bit wide visually.  Lundmark estimated 60’ x 60’ as well.  It depends whether the brighter red/orange stars at the perimeter ought to be considered part of the cluster.  Collinder estimated 35’ x 30’ at 140 degrees position angle, which is a good compromise and estimated fit visually.  Coordinates updated from Steinicke RNGC 2026."
 Cr 173,120.704167,-46.383333,370,1.3125,175,,--,,,,,lamdba Velorum cluster,"Collinder 173: Collinder (1931) diameter 420’ x 320’ (Lundmark) and 420’ x 300’ (Collinder) with both estimating the same for elongation angle of 175 degrees.  SIMBAD (11/2026) has no data for an object with this identifier.  Archinal and Hynes (2003) list a diameter of 370’ but in their note (p. 69, Table 4.1) say: “Skiff: Too large to check, sparse.  Archinal: Too large to check on DSS (4d image used) as supposedly 370’ in size.”  Dimensions from Collinder (1931) adopted here.  Collinder refers to the object as “lambda Velorum cluster” in his note on Cr 173, but this is alleged to be a typo of a lambda for a gamma character, and he meant to refer to gamma Velorum.  The coordinates here are from Archinal and Hynes (2003) and centered on the Vela OB2 stellar association, about 1.5 degrees away from gamma Velorum.  Note: testing shows that Cr 177 aka Mel 84 is a much smaller cluster that falls within the SSE region of Cr 173 when diameter is taken as 420’, but falls just outside of it when diameter is taken as 370’."
 Cr 174,121.2425,-28.146667,22,,,49,NGC 2527,,,,,,
 Cr 175,121.767083,-29.883889,3.5,,,6.6,NGC 2533,,,,,,
@@ -225,9 +225,9 @@ Cr 223,157.6,-60.083333,9,,,,--,,,,,,
 Cr 224,158.974167,-58.236111,5,,,13,NGC 3293,,,,,,
 Cr 225,159.327917,-58.66,5,,,,NGC 3324,,,,,,
 Cr 226,159.697917,-54.115556,6,,,,NGC 3330,,,,,,
-Cr 227,160.55,-65.1,16,,,,--,,Melotte 101,,,,
+Cr 227,160.527135469331,-65.0903027291409,20,1.33333333333333,155,,--,,Melotte 101,,,,"Collinder 227: Melotte 101 original diameter 15’ is tight. Collinder (1931) has Lundmark estimating 17’ x 14’ at 165 deg, and Collinder with 20’ x 15’ at 155 degree position angle.  Collinder’s measurements used here as best visual fit."
 Cr 228,160.516667,-59.916667,14,,,,--,,,,,,
-Cr 229,160.845833,-64.436944,100,,,173.9,IC 2602,,Melotte 102,,,VDBH 103,Collinder 229: Angular size updated in SIMBAD based on “2020A&A...633A..99C” which is “Clusters and mirages: cataloguing stellar aggregates in the Milky Way” (2020) by Anders and Cantat-Gaudin
+Cr 229,160.735416666667,-64.3942,70,1.16666666666667,80,173.9,IC 2602,,Melotte 102,,Caldwell 102,Southern Pleiades,"Collinder 229: Angular size updated in SIMBAD based on “2020A&A...633A..99C” which is “Clusters and mirages: cataloguing stellar aggregates in the Milky Way” (2020) by Anders and Cantat-Gaudin.  Variation in estimates of diameter and axis ratio from Melotte through today, but visually, the dimensions (70’ x 60’) and axis ratio (1.6) given here are a good fit. Position angle (80 deg) from Lundmark used here."
 Cr 230,160.983333,-59.55,5,,,,--,,,Trumpler 14,,,
 Cr 231,161.179167,-59.366667,15,,,,--,,,Trumpler 15,,,
 Cr 232,161.245833,-59.55,4,,,,--,,,,,,
