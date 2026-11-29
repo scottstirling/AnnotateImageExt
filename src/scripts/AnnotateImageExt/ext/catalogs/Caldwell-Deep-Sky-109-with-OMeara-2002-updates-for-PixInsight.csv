@@ -6,7 +6,7 @@ C 4,315.397916666667,68.1694,18,,,7.7,reflection nebula,NGC 7023,,,Iris Nebula,V
 C 5,56.7,68.1,16.1,,,7.9,galaxy,IC 342,,,Hidden Galaxy,,,
 C 6,269.65,66.6333,0.5,,,8.1,planetary nebula,NGC 6543,,,Cat’s Eye Nebula,,,
 C 7,114.225,65.6,23.8,,,7.3,galaxy,NGC 2403,,,Fireworks Galaxy,,,
-C 8,22.375,63.3,7,,,9.5,open cluster,NGC 559,,13,Ghost’s Goblet,,,
+C 8,22.375,63.3,7,,,9.5,open cluster,NGC 559,,Cr 13,Ghost’s Goblet,,,
 C 9,344.2,62.6167,50,,,10,emission nebula,,,,Cave Nebula,Sh 2-155,,
 C 10,26.5708333333333,61.2183,15,,,6.7,open cluster,NGC 663,Mel 11,Cr 20,Horseshoe Cluster,,,"Coordinates updated from RNGC (Steinicke, 2026)"
 C 11,350.175,61.2,15,,,10,emission nebula,NGC 7635,,,Bubble Nebula,,,
@@ -14,7 +14,7 @@ C 12,308.7,60.15,11.2,,,8.8,galaxy,NGC 6946,,,Firecracker Galaxy,,,
 C 13,19.775,58.3333,20,,,6.4,open cluster,NGC 457,Mel 7,Cr 12,ET Cluster,Phi Cas Cluster,,
 C 14,35,57.1333,60,,,4.5,open cluster,,,,Double Cluster,,,"Double Cluster in Perseus, the west and east pair of NGC 869 and NGC 884, aka Mel 13 and Mel 14, aka Col 24 and Col 25."
 C 15,296.2,50.5167,0.5,,,8.5,planetary nebula,NGC 6826,,,Blinking Planetary,,,
-C 16,333.825,49.8833,30,,,6.4,open cluster,NGC 7243,Mel 240,448,,,,
+C 16,333.825,49.8833,30,,,6.4,open cluster,NGC 7243,Mel 240,Cr 448,,,,
 C 17,8.3,48.5,17.8,,,9.5,galaxy,NGC 147,,,,,,
 C 18,9.75,48.3333,17,,,9.2,galaxy,NGC 185,,,,,,
 C 19,328.375,47.2667,10,,,9.3,emission nebula,IC 5146,,Cr 470,Cocoon Nebula,,,Caldwell 19 refers to the combination of the emission nebula (IC 5146) and open cluster (Cr 470) centered at this location.
@@ -45,10 +45,10 @@ C 43,0.825,16.15,5.5,,,10.6,galaxy,NGC 7814,,,Electric Arc,Little Sombrero,,
 C 44,346.225,12.3167,3.9,,,10.8,galaxy,NGC 7479,,,Propeller Galaxy,,,
 C 45,204.375,8.8833,6.1,,,10.3,galaxy,NGC 5248,,,,,,
 C 46,99.7895833333333,8.7444,3.5,,,10,reflection nebula,NGC 2261,,,Hubble’s Variable Nebula,LBN 920,,O’Meara gives dimensions of 3.5’ x 1.5’ but no position angle.  Coordinates updated from Steinicke RNGC 2026
-C 47,308.55,7.4,7.1,,,8.8,globular cluster,NGC 6934,,,,,,
+C 47,308.55,7.4,7.1,,,8.8,globular cluster,NGC 6934,Mel 230,,,,,
 C 48,137.575,7.0333,4.6,,,10.1,galaxy,NGC 2775,,,,,,
 C 49,98.075,5.05,80,,,5,emission nebula,NGC 2237,,,Rosette Nebula,,,O’Meara gives dimensions of 80’ x 60’ but no position angle.
-C 50,98.1,4.8667,30,,,4.4,open cluster,NGC 2244,,,,,,Open cluster within the Rosette Nebula
+C 50,98.1,4.8667,30,,,4.4,open cluster,NGC 2244,Mel 47,Cr 99,,,,Open cluster within the Rosette Nebula
 C 51,16.2,2.1167,18.8,,,9.2,galaxy,IC 1613,,,The Scarecrow,,,
 C 52,192.15,-5.8,7.1,,,9,galaxy,NGC 4697,,,,,,
 C 53,151.3,-7.7167,7,,,8.9,galaxy,NGC 3115,,,The Spindle,,,
