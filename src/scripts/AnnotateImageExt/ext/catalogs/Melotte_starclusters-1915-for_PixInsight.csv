@@ -1,9 +1,9 @@
 id,alpha,delta,diameter,NGC_IC,Messier,Collinder,Class,Other name,Editor notes
-Mel 1,6.01435381803669,-72.0789108212537,42,NGC 104,,,I,,
+Mel 1,6.02166666666667,-72.0803,42,NGC 104,,,I,Caldwell 106,"Coordinates updated from Revised NGC (Steinicke, 2026), which lists diameter as 50’."
 Mel 2,11.875,85.2583,15,NGC 188,,Cr 6,II,Caldwell 1,"Coordinates updated from Revised NGC (Steinicke, 2026)."
-Mel 3,13.1694742732154,-26.5897546513791,12,NGC 288,,,I,,
-Mel 4,15.5803100660241,-70.8457429524611,10,NGC 362,,,I,,
-Mel 5,15.8648676293653,-72.063190279637,8,NGC 371,,,I,,
+Mel 3,13.1895833333333,-26.5975,12,NGC 288,,,I,,"Coordinates updated from Revised NGC (Steinicke, 2026)."
+Mel 4,15.8095833333333,-70.8478,10,NGC 362,,,I,Caldwell 104,"Coordinates updated from Revised NGC (Steinicke, 2026)."
+Mel 5,15.8583333333333,-72.065,8,NGC 371,,,I,,"Coordinates updated from Revised NGC (Steinicke, 2026)."
 Mel 6,18.9141016080618,58.8124613819341,4,NGC 436,,Cr 11,III,,
 Mel 7,19.7714064653195,58.326488287249,10,NGC 457,,Cr 12,II,,
 Mel 8,23.3458333333333,60.6583,5,NGC 581,M 103,Cr 14,III,,
@@ -69,7 +69,7 @@ Mel 67,114.064858683174,-20.6055510297544,8,NGC 2421,,Cr 151,II,,
 Mel 68,114.14987444199,-14.4893719708368,25,NGC 2422,,Cr 152,II,,
 Mel 69,114.608228196634,21.57471186899,7,NGC 2420,,Cr 154,II,,
 Mel 70,114.28098708359,-13.8571785777749,20,NGC 2423,,Cr 153,III,,
-Mel 71,114.3829,12.065,9,--,,Cr 155,II,,"Mel 71 note: “A small, well-defined cluster of faint stars.  Condensed towards centre.”  Coordinagtes and diameter updated from SIMBAD (11/2026)."
+Mel 71,114.3829,12.065,9,--,,Cr 155,II,,"Mel 71 note: “A small, well-defined cluster of faint stars.  Condensed towards centre.”  Coordinates and diameter updated from SIMBAD (11/2026)."
 Mel 72,114.6179,-10.6981,6.4,--,,Cr 156,III,,"Mel 72 note: “A small, loose clustering of faint stars.  Not well defined.”  Collinder (p. B31, 1931) notes: “Triangular shape.”  Coordinates and diameter updated from SIMBAD for Melotte 72 entry (11/2026)."
 Mel 73,115.231811671157,-19.0824953808601,4,NGC 2432,,Cr 157,III,,
 Mel 74,115.220358477053,-31.6496691470713,9,NGC 2439,,Cr 158,II,,
@@ -95,7 +95,7 @@ Mel 93,131.404002826727,-48.782039866204,15,NGC 2670,,Cr 200,III,,
 Mel 94,132.818473025427,11.809778754455,15,NGC 2682,M 67,Cr 204,II,,
 Mel 95,137.990028363703,-64.8622147505082,5,NGC 2808,,,I,,
 Mel 96,139.008607222824,-36.6171119859471,9,NGC 2818,,Cr 206,II,,
-Mel 97,141.774402944455,-57.0352391199702,20,(IC 2488),,Cr 208,III,,"Mel 97 note: “A loose clustering of fairly bright stars.” No diameter given so defaulting to 20 arc minutes from Collinder’s Cr 208.  Collinder (B33, 1931) notes for Cr 208: “IC 2488. Mel. 87; Rb 83.”"
+Mel 97,141.8625,-56.9567,20,(IC 2488),,Cr 208,III,,"Mel 97 note: “A loose clustering of fairly bright stars.” No diameter given so defaulting to 20 arc minutes from Collinder’s Cr 208.  Collinder (B33, 1931) notes for Cr 208: “IC 2488. Mel. 87; Rb 83.”  Coordinates updated from Revised NGC (Steinicke, 2026)."
 Mel 98,150.679866046866,-60.1169846109581,30,NGC 3114,,Cr 215,II,,
 Mel 99,154.400585087544,-46.4000651635352,15,NGC 3201,,,I,,
 Mel 100,158.954064660287,-58.2347543335135,8,NGC 3293,,Cr 224,III,,
@@ -107,14 +107,14 @@ Mel 105,169.876403059313,-63.5139811601442,4,--,,Cr 246,II,,
 Mel 106,171.423068141906,-43.2331143304382,12,NGC 3680,,Cr 247,III,,
 Mel 107,174.039712580165,-61.6033013862623,10,NGC 3766,,Cr 248,II,,
 Mel 108,177.714827778437,-55.6895415590676,6,(NGC 3960),,Cr 250,II,,"Trumpler (p. 175, 1930): “NGC 3960 – R.A. of NGC corrected by -3m.6, it must be the same cluster as Melotte 108.” Collinder (B34, 1931), notes Melotte’s diameter of 6 arc minutes for it."
-Mel 109,181.67369115164,-61.2401751449483,9,NGC 4103,,Cr 252,III,,
-Mel 110,186.128439831585,-61.8877589963944,15,NGC 4349,,Cr 255,II,,
+Mel 109,181.664583333333,-61.25,9,NGC 4103,,Cr 252,III,,"Coordinates updated from Revised NGC (Steinicke, 2026), which lists diameter as 6’."
+Mel 110,186.025,-61.8703,15,NGC 4349,,Cr 255,II,,"Coordinates updated from Revised NGC (Steinicke, 2026), which lists diameter as a mere 4’, which seems too small visually."
 Mel 111,186.253707981837,26.1125455787781,450,--,,Cr 256,IV,,Mel 111 note: “The large extended cluster in Coma Berenices.  Appears to extend over an area 6 degrees square.”
 Mel 112,186.481665040264,-72.6708034637212,12,NGC 4372,,,I,,
 Mel 113,189.87519978631,-26.7497063785268,8,NGC 4590,M 68,,I,,
-Mel 114,193.417987442501,-60.3433708271952,10,NGC 4755,,Cr 264,II,,
-Mel 115,194.838607314689,-70.8737208435711,6,NGC 4833,,,I,,
-Mel 116,195.037493729722,-59.6063912262134,10,NGC 4852,,Cr 266,III,,
+Mel 114,193.4125,-60.3617,10,NGC 4755,,Cr 264,II,,"Coordinates updated from Revised NGC (Steinicke, 2026)"
+Mel 115,194.895833333333,-70.8742,6,NGC 4833,,,I,Caldwell 105,"Coordinates updated from Revised NGC (Steinicke, 2026), which lists diameter as 14’. aka Caldwell 105."
+Mel 116,195.037493729722,-59.6063912262134,10,NGC 4852,,Cr 266,III,,"Coordinates updated from Revised NGC (Steinicke, 2026), which lists diameter as 12’."
 Mel 117,198.230416666667,18.1697,5,NGC 5024,M 53,,I,,"Coordinates updated from Revised NGC (Steinicke, 2026)"
 Mel 118,201.694636646477,-47.3034502721712,45,NGC 5139,,,I,,
 Mel 119,205.55247392321,28.3786031494422,18,NGC 5272,M 3,,I,,
@@ -141,7 +141,7 @@ Mel 139,240.927203654763,-60.4963056402228,10,NGC 6025,,Cr 296,III,,
 Mel 140,243.311711788793,-54.2086384266016,15,NGC 6067,,Cr 298,II,,
 Mel 141,244.715833333333,-57.8997,20,NGC 6087,,Cr 300,III,,"Coordinates updated from Revised NGC (Steinicke, 2026)"
 Mel 142,244.260416666667,-22.9744,5,NGC 6093,M 80,,I,,"Coordinates updated from Revised NGC (Steinicke, 2026)"
-Mel 143,246.4525,-72.2011,5,NGC 6101,,,I,,"Coordinates updated from Revised NGC (Steinicke, 2026)"
+Mel 143,246.4525,-72.2011,5,NGC 6101,,,I,Caldwell 107,"Coordinates updated from Revised NGC (Steinicke, 2026)"
 Mel 144,245.897916666667,-26.5247,20,NGC 6121,M 4,,I,,"Coordinates updated from Revised NGC (Steinicke, 2026)"
 Mel 145,246.321666666667,-40.6669,25,NGC 6124,,Cr 301,II,,"Coordinates updated from Revised NGC (Steinicke, 2026)"
 Mel 146,246.931666666667,-49.1642,9,NGC 6134,,Cr 303,II,,"Coordinates updated from Revised NGC (Steinicke, 2026)"
@@ -238,9 +238,9 @@ Mel 236,322.966666666667,48.425,30,NGC 7092,M 39,Cr 438,IV,,"Coordinates updated
 Mel 237,325.096255441989,-23.1806065118049,6,NGC 7099,M 30,,I,,
 Mel 238,331.297156425266,46.4860343478429,20,NGC 7209,,Cr 444,III,,
 Mel 239,332.61584710481,52.8256128435969,6,(IC 1434),,Cr 445,III,,"Collinder  (B43, 1931) Cr 445 aka IC 1434 note says: “IC 1434 = Mel. 239 = Rb 147.”"
-Mel 240,333.811750346296,49.880836954863,20,NGC 7243,,Cr 448,III,,
+Mel 240,333.811750346296,49.880836954863,20,NGC 7243,,Cr 448,III,,aka Caldwell 16
 Mel 241,333.810991482484,54.3309408635599,3,NGC 7245,,Cr 449,III,,
 Mel 242,347.093046454346,-15.6253200317066,3,NGC 7492,,,I,,
 Mel 243,351.062931890599,61.5991513485652,12,NGC 7654,M 52,Cr 455,II,,
 Mel 244,357.456148700265,68.0225970144551,10,NGC 7762,,Cr 457,III,,
-Mel 245,359.369166666667,56.7144,30,NGC 7789,,Cr 460,II,,"Coordinates updated from Revised NGC (Steinicke, 2026).  aka Caroline’s Cluster"
+Mel 245,359.369166666667,56.7144,30,NGC 7789,,Cr 460,II,Caroline’s Rose,"Coordinates updated from Revised NGC (Steinicke, 2026).  aka Caroline’s Rose"
