@@ -16,8 +16,8 @@ Mel 14,35.6170338977604,57.107568041236,36,NGC 884,,Cr 25,II,Double cluster (E),
 Mel 15,38.1943335834546,61.4432131888312,20,--,,,III,,
 Mel 16,40.64625,61.594444,18,NGC 1027,,Cr 30,III,,"Coordinates updated from Revised NGC (Steinicke, 2026)."
 Mel 17,40.5074398908561,42.7783758143984,30,NGC 1039,M 34,Cr 31,II,,"See note to Mel 18.  The diameters of Mel 17 and Mel 18 were mistakenly transposed by Melotte from the NGC, according to Raab (1922) and Collinder  (1931).  Melotte gave 7 arc minutes for Mel 17 aka NGC 1039, but it should be 30 arc minutes.  And vice-versa for Mel 18 aka NGC 1245."
-Mel 18,48.6740094107383,47.2405885826215,7,NGC 1245,,Cr 38,II,,"Collinder  (1931) Cr 38 aka NGC 1245 note says: “Diameter and description confused by Melotte.” And refers to note in Collinder 31, which continues: ”As pointed out by Raab, Melotte evidently has confused the diameters and descriptions of NGC 1039 and 1245.”"
-Mel 19,48.0582320391223,-55.225271933009,5,NGC 1261,,,I,,
+Mel 18,48.6740094107383,47.2405885826215,7,NGC 1245,,Cr 38,II,,"Collinder (1931) Cr 38 aka NGC 1245 note says: “Diameter and description confused by Melotte.” And refers to note in Collinder 31, which continues: ”As pointed out by Raab, Melotte evidently has confused the diameters and descriptions of NGC 1039 and 1245.”"
+Mel 19,48.06375,-55.2164,5,NGC 1261,,,I,Caldwell 87,"Coordinates updated from Revised NGC (Steinicke, 2026), which lists diameter of 6.8’."
 Mel 20,50.5090711123969,48.6106481278798,300,--,,Cr 39,IV,Perseus cluster,"Diameter derived from Melotte’s note: “The large extended cluster in Perseus, covering an area 5 degrees square.”  Trumpler (1930) gives an angular diameter of 240 arc minutes.  Collinder (1931) gives 220x180”"
 Mel 21,52.9137319464211,37.325318360557,15,NGC 1342,,Cr 40,III,,
 Mel 22,56.7358282428985,24.1114326819845,110,--,M 45,Cr 42,IV,Pleiades,
@@ -28,7 +28,7 @@ Mel 26,71.4258333333333,19.1192,40,NGC 1647,,Cr 54,II,,"Coordinates updated from
 Mel 27,72.7597018112378,43.6899522289699,15,NGC 1664,,Cr 56,II,,
 Mel 28,75.9583333333333,23.77,45,NGC 1746,,Cr 57,II,,"Coordinates updated from Revised NGC (Steinicke, 2026)"
 Mel 29,78.1125,16.6833,15,(NGC 1817),,Cr 60,II,,"Trumpler (p. 175, 1930): “The cluster Melotte 29 should undoubtedly be identified with this [NGC 1817] and not NGC 1807.”  Collinder (1931) includes both NGC 1807 and NGC 1817 as Cr 59 and Cr 60, respectively.  To Trumpler’s point, the diameters from each author match up better with NGC 1817, a 20’ open cluster, than NGC 1807, 5.4’, a much smaller nearby asterism.  Coordinates updated from Revised NGC (Steinicke, 2026)"
-Mel 30,78.5219528505882,-40.0352410303728,8,NGC 1851,,,I,,
+Mel 30,78.52625,-40.0467,8,NGC 1851,,,I,Caldwell 73,"Coordinates updated from Revised NGC (Steinicke, 2026), which lists diameter as 12’."
 Mel 31,79.54166,33.37361,67.7,--,,,IV,,"Diameter from note: “A few bright stars forming an extended cluster scattered over an area 1 degree square.  14, 16, 19 Aurigae are included.” Center is 16 around Aurigae.  Coordinates updated from SIMBAD (Nov, 2026)."
 Mel 32,80.0208333333333,39.3433,9,NGC 1857,,Cr 61,III,,"Coordinates updated from Revised NGC (Steinicke, 2026)"
 Mel 33,80.69,33.4144,12,NGC 1893,,Cr 63,III,,"Coordinates updated from Revised NGC (Steinicke, 2026)"
@@ -101,7 +101,7 @@ Mel 99,154.400585087544,-46.4000651635352,15,NGC 3201,,,I,,
 Mel 100,158.954064660287,-58.2347543335135,8,NGC 3293,,Cr 224,III,,
 Mel 101,160.527135469331,-65.0903027291409,15,--,,,II,,Mel 101 note: “A distinct cluster of somewhat faint stars.  Not in NGC or Bailey.  Falls south of loose cluster around theta Carinae.  Resembles NGC 4349.”  NGC 4349 is cataloged here as Melotte 110.
 Mel 102,160.735416666667,-64.3942,70,(IC 2602),,Cr 229,IV,,"Collinder  (B33, 1931) Cr 229 aka IC 2602 note says: “IC 2602 = Mel 102 (Rb 87). -D. Mel. 70 arc minutes,” and Collinder identifies it with this object.  Coordinates updated from Steinicke, RNGC 2026."
-Mel 103,166.61295957915,-58.673905060923,60,NGC 3532,,Cr 238,II,,
+Mel 103,166.416666666667,-58.7333,60,NGC 3532,,Cr 238,II,Caldwell 91,"Coordinates updated from RNGC (Steinicke, 2026), which lists diameter of 50’."
 Mel 104,169.475993224526,-62.7132472924623,12,--,,,II,,Mel 104 note: “A well-defined cluster condensing towards centre.  Noted by Bailey.”
 Mel 105,169.876403059313,-63.5139811601442,4,--,,Cr 246,II,,
 Mel 106,171.423068141906,-43.2331143304382,12,NGC 3680,,Cr 247,III,,
@@ -116,10 +116,10 @@ Mel 114,193.4125,-60.3617,10,NGC 4755,,Cr 264,II,,"Coordinates updated from Revi
 Mel 115,194.895833333333,-70.8742,6,NGC 4833,,,I,Caldwell 105,"Coordinates updated from Revised NGC (Steinicke, 2026), which lists diameter as 14’. aka Caldwell 105."
 Mel 116,195.037493729722,-59.6063912262134,10,NGC 4852,,Cr 266,III,,"Coordinates updated from Revised NGC (Steinicke, 2026), which lists diameter as 12’."
 Mel 117,198.230416666667,18.1697,5,NGC 5024,M 53,,I,,"Coordinates updated from Revised NGC (Steinicke, 2026)"
-Mel 118,201.694636646477,-47.3034502721712,45,NGC 5139,,,I,,
+Mel 118,201.695833333333,-47.4808,45,NGC 5139,,,I,Caldwell 80,"Coordinates updated from Revised NGC (Steinicke, 2026), Omega Centauri globular cluster.  RNGC lists diameter at 55’."
 Mel 119,205.55247392321,28.3786031494422,18,NGC 5272,M 3,,I,,
 Mel 120,206.674420948353,-62.9014319200348,3,NGC 5281,,Cr 276,III,,
-Mel 121,206.606556614199,-51.3680167259528,6,NGC 5286,,,I,,
+Mel 121,206.610416666667,-51.3728,6,NGC 5286,,,I,Caldwell 84,"Coordinates updated from Revised NGC (Steinicke, 2026), which lists diameter as 11’."
 Mel 122,208.483329376211,-61.8602172738165,12,NGC 5316,,Cr 279,II,,
 Mel 123,211.90111101656,-48.3102125493818,30,NGC 5460,,Cr 280,III,,
 Mel 124,211.374289105324,28.5217914374133,8,NGC 5466,,,I,,
@@ -129,7 +129,7 @@ Mel 127,218.794463065081,-56.5561626992599,8,NGC 5662,,Cr 284,III,,
 Mel 128,220.863433644368,-57.5436652544644,6,NGC 5715,,Cr 286,II,,
 Mel 129,225.253073393167,-82.222450726348,3,IC 4499,,,I,,
 Mel 130,226.304452893004,-54.3411365567578,40,NGC 5822,,Cr 289,III,,
-Mel 131,226.431568011498,-55.5903515908371,9,NGC 5823,,Cr 290,II,,
+Mel 131,226.377083333333,-55.6036,9,NGC 5823,,Cr 290,II,Caldwell 88,"Coordinates updated from RNGC (Steinicke, 2026), which lists diameter as 12’."
 Mel 132,229.364930730983,-21.017951699835,6,NGC 5897,,,I,,
 Mel 133,229.63922281221,2.08472813421094,15,NGC 5904,M 5,,I,,
 Mel 134,232.006484431906,-50.6663865808678,4.5,NGC 5927,,,I,,
@@ -139,11 +139,11 @@ Mel 137,238.057197676006,-56.4694747578753,4,NGC 5999,,Cr 293,II,,
 Mel 138,238.965653359234,-57.4288314338528,3,NGC 6005,,Cr 294,II,,
 Mel 139,240.927203654763,-60.4963056402228,10,NGC 6025,,Cr 296,III,,
 Mel 140,243.311711788793,-54.2086384266016,15,NGC 6067,,Cr 298,II,,
-Mel 141,244.715833333333,-57.8997,20,NGC 6087,,Cr 300,III,,"Coordinates updated from Revised NGC (Steinicke, 2026)"
+Mel 141,244.715833333333,-57.8997,20,NGC 6087,,Cr 300,III,Caldwell 89,"Coordinates updated from Revised NGC (Steinicke, 2026), which lists diameter as 15’."
 Mel 142,244.260416666667,-22.9744,5,NGC 6093,M 80,,I,,"Coordinates updated from Revised NGC (Steinicke, 2026)"
 Mel 143,246.4525,-72.2011,5,NGC 6101,,,I,Caldwell 107,"Coordinates updated from Revised NGC (Steinicke, 2026)"
 Mel 144,245.897916666667,-26.5247,20,NGC 6121,M 4,,I,,"Coordinates updated from Revised NGC (Steinicke, 2026)"
-Mel 145,246.321666666667,-40.6669,25,NGC 6124,,Cr 301,II,,"Coordinates updated from Revised NGC (Steinicke, 2026)"
+Mel 145,246.321666666667,-40.6669,25,NGC 6124,,Cr 301,II,Caldwell 75,"Coordinates updated from Revised NGC (Steinicke, 2026). Modern RNGC and SIMBAD list diameter at 40’."
 Mel 146,246.931666666667,-49.1642,9,NGC 6134,,Cr 303,II,,"Coordinates updated from Revised NGC (Steinicke, 2026)"
 Mel 147,246.80875,-26.0242,5,NGC 6144,,,I,,"Coordinates updated from Revised NGC (Steinicke, 2026)"
 Mel 148,248.124031061953,-13.0471209740893,7,NGC 6171,,,I,,
@@ -151,7 +151,7 @@ Mel 149,250.095913491306,-43.3643518186903,7,NGC 6192,,Cr 309,II,,
 Mel 150,250.418002570458,36.4593117522421,12,NGC 6205,M 13,,I,,
 Mel 151,251.797970750069,-1.94659166905693,9,NGC 6218,M 12,,I,,
 Mel 152,252.678191171134,-44.7241768979389,3,(NGC 6216),,Cr 314,III,,"Trumpler (p. 175, 1930): “NGC 6216 – Melotte 152 should be identified with this [NGC 6216] and not with NGC 6222.” Trumpler lists 3.8 arc minutes angular diameter for NGC 6216. Collinder (1931, p. B37) notes that NGC 6222 (Mel. 152) and NGC 6216 are “probably one and the same.”  Archinal and Hynes (2003, pp. 175-176) conclude that NGC 6222 is an unidentifiable cluster of 20’ diameter observed by Herschel, but they agree with Trumpler and Collinder that NGC 6216 is the only cluster matching the location and dimensions recorded by all: from Herschel to Melotte to Trumpler and Collinder."
-Mel 153,253.540833333333,-41.825,135.4,NGC 6231,,Cr 315,IV,,"Diameter derived from note: “extending over a field 2 degrees square”  Coordinates updated from Revised NGC (Steinicke, 2026)"
+Mel 153,253.540833333333,-41.825,120,NGC 6231,,Cr 315,IV,Caldwell 76,"Diameter derived from note (1915, p. 183):  “Cluster of bright stars forming part of a larger irregular cluster extending over a field two degrees square.”.  Collinder (1931) has Lundmark and Collinder both estimating 16’ x 13’ at 0 degrees position angle.  Coordinates updated from Revised NGC (Steinicke, 2026), which lists angular size of 14’."
 Mel 154,253.34666184839,-22.1832213140575,1.5,NGC 6235,,,I,,
 Mel 155,253.8775,-39.4669,10,NGC 6242,,Cr 317,II,,"Coordinates updated from Revised NGC (Steinicke, 2026)"
 Mel 156,254.781034634992,-52.7054855378282,6,NGC 6253,,Cr 321,II,,
@@ -168,13 +168,13 @@ Mel 166,259.429064088258,-39.4437623068629,5,NGC 6318,,Cr 325,II,,
 Mel 167,259.78850862952,-18.5223888694274,3,NGC 6333,M 9,,I,,
 Mel 168,259.292832974935,43.1429004462918,8,NGC 6341,M 92,,I,,
 Mel 169,261.157124097943,-49.9282300280974,14,IC 4651,,,II,,
-Mel 170,261.348558596938,-48.4095675012865,2,NGC 6352,,Cr 328,I,,Mel 170 note: “Globular cluster of very faint stars.”
+Mel 170,261.371666666667,-48.4222,2,NGC 6352,,Cr 328,I,,"Mel 170 note: “Globular cluster of very faint stars.”  Coordinates updated from Revised NGC (Steinicke, 2026), which lists diameter of 9’."
 Mel 171,260.906687034592,-17.811665844181,1.5,NGC 6356,,,I,,
 Mel 172,262.954520251728,-67.0474288818697,10,NGC 6362,,,I,,
 Mel 173,261.929296944989,-5.06790511286148,6,NGC 6366,,,I,,
 Mel 174,264.078069275247,-44.7329699902237,3,NGC 6388,,,I,,
 Mel 175,264.411976955074,-3.24389907284522,6,NGC 6402,M 14,,I,,
-Mel 176,265.158561032279,-53.6735287774913,18,NGC 6397,,,I,,
+Mel 176,265.172083333333,-53.6731,18,NGC 6397,,,I,Caldwell 86,"Coordinates updated from Revised NGC (Steinicke, 2026), which lists diameter of 31’."
 Mel 177,265.05,-36.9617,6,NGC 6400,,Cr 342,III,,"Coordinates updated from Revised NGC (Steinicke, 2026)"
 Mel 178,265.083333333333,-32.2583,25,NGC 6405,M 6,Cr 341,II,,"Coordinates updated from Revised NGC (Steinicke, 2026)"
 Mel 179,266.575156519767,5.71079647359329,60,(IC 4665),,Cr 349,IV,,"Mel 179 note: “A few bright stars forming a very open cluster.  Not in NGC, but noted by Bailey.”  Collinder does not mention Melotte’s identifier or diameter in his notes for Cr 349 at the exact same coordinates, but catalogs it as IC 4665. So did Trumpler (1930, Table 16, p. 174)."
@@ -189,7 +189,7 @@ Mel 187,270.854166666667,-27.8911,5,NGC 6520,,Cr 361,II,,Note: “in the brighte
 Mel 188,271.055416666667,-22.5,10,NGC 6531,M 21,Cr 363,III,,"Coordinates updated from Revised NGC (Steinicke, 2026)"
 Mel 189,270.952968541084,0.303052919210148,0.75,NGC 6535,,,I,,
 Mel 190,271.205007195828,-7.57820770934104,4.8,NGC 6539,,,I,,"No diameter given. Set to 4.8’ per SIMBAD and its source, a 2019 reference: 2019MNRAS.489.3093S”"
-Mel 191,272.013502193618,-43.7225895678721,7,NGC 6541,,,I,,
+Mel 191,272.009166666667,-43.7111,7,NGC 6541,,,I,Caldwell 78,"Coordinates updated from Revised NGC (Steinicke, 2026), which lists diameter as 15’."
 Mel 192,271.835833333333,-24.9969,1,NGC 6544,,Cr 366,I,,"Mel 192 note: “A bright nebulous knot in the great star cloud in Sagittarius.  Probably a globular cluster, but doubtful on this scale of photograph as there is a clustering of small stars here.  Classed as a nebula in NGC.”"
 Mel 193,272.315,-25.9072,1.5,NGC 6553,,,I,,
 Mel 194,272.575680031482,-31.76621087552,0.75,NGC 6558,,Cr 368,I,,"Mel 194 note: “Very small.  In richest part of Sagittarius star cloud, and hardly looks like a globular cluster.  Difficult to decide on this scale photograph.  Classed as a globular cluster in NGC.”"
@@ -216,7 +216,7 @@ Mel 214,282.882095999677,10.3518766544009,12,NGC 6709,,Cr 392,III,,
 Mel 215,283.264772335164,-8.71202411350792,2.5,NGC 6712,,,I,,"Mel 215 note: “Probably a globular cluster, though difficult to decide on plates; has a nebulous appearance with central condensation.  Classed as a globular cluster in NGC; marked ? by Bailey.”"
 Mel 216,283.776033936263,-30.4749638391739,3,NGC 6715,M 54,,I,,
 Mel 217,284.883578759364,-36.6315530096949,8,NGC 6723,,,I,,
-Mel 218,287.707303856617,-59.9742009679266,18,NGC 6752,,,I,,
+Mel 218,287.715833333333,-59.9814,18,NGC 6752,,,I,Caldwell 93,"Mel 218: Coordinates updated from Revised NGC (Steinicke, 2026). RNGC has diameter of 29’."
 Mel 219,287.79708829126,1.03097329459079,1,NGC 6760,,,I,,
 Mel 220,289.150221342016,30.1781859776788,1.5,NGC 6779,M 56,,I,,
 Mel 221,295.011694134082,-30.9382230708495,14,NGC 6809,M 55,,I,,

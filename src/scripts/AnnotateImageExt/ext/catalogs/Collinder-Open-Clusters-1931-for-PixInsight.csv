@@ -55,7 +55,7 @@ Cr 53,70.152083,50.461667,5,,,3.8,NGC 1624,,,,,,
 Cr 54,71.481667,19.111667,45,,,,NGC 1647,,Melotte 26,,,,
 Cr 55,72.120417,10.930278,20,,,,NGC 1662,,,,,,
 Cr 56,72.785,43.674444,18,,,,NGC 1664,,Melotte 27,,,,
-Cr 57,75.959167,23.767778,42,,,,NGC 1746,,Melotte 28,,,,
+Cr 57,75.959167,23.767778,50,,,,NGC 1746,,Melotte 28,,,,"Lundmark’s (Collinder, 1931) estimate of 50’ x 50’ used here. Melotte (1915) estimated 45’."
 Cr 58,77.02375,37.022778,6,,,,NGC 1778,,,,,,
 Cr 59,77.67125,16.531111,17,,,,NGC 1807,,,,,,"SIMBAD has done something weird with Collinder 59, 61 and NGC 1807 vs 1875, which I need to unwind … TODO!"
 Cr 60,78.109583,16.684167,16,,,,NGC 1817,,Melotte 29,,,,"Trumpler (p. 175, 1930): “The cluster Melotte 29 should undoubtedly be identified with this [NGC 1817] and not NGC 1807.”  Collinder (1931) includes both NGC 1807 and NGC 1817 as Cr 59 and Cr 60, respectively.  To Trumpler’s point, the diameters from each author match up better with NGC 1817, a 20’ open cluster, than NGC 1807, 5.4’, a much smaller nearby asterism.  Coordinates updated from Revised NGC (Steinicke, 2026)"
@@ -189,7 +189,7 @@ Cr 187,126.05,-29.15,7,,,,--,,,,,,
 Cr 188,129.312083,-29.950278,11,,,10.4,NGC 2627,,Melotte 87,,,,
 Cr 189,130.1,19.67,120,,,118.2,NGC 2632,Messier 44,Melotte 88,,,Praesepe,"Collinder 189: Melotte’s (1915) diameter of 120’ derived from his note (in British idiom): “Extends over a field quite 2 degrees square.” Collinder interprets Mel 88’s description as 120’ in his own notes (p. B32, 1931), but himself measures 80’, quotes Trumpler for 90’, Raab for 160’ and Lundmark for 100’ (but in the catalogue entry Lundmark’s value is 95’), Bailey for 60’; quite a range, uncertain angular size between 60 to 160 arc minutes.  RNGC (Steinicke, 2026) lists 70’.  Archinal and Hynes (2003) list 70’.  SIMBAD lists 118.2’ from 2020A&A...633A..99C.  Coordinates updated from Revised NGC (Steinicke, 2026).  TODO: test diameter in image annotation."
 Cr 190,129.608333,-34.771667,3,,,6.8,NGC 2635,,Melotte 89,,,,
-Cr 191,130.0875,-53.089167,60,,,,IC 2391,,,,,,
+Cr 191,130.075,-52.9167,60,,,,IC 2391,,,,Caldwell 85,Omicron Velorum Cluster,"Collinder 191: Coordinates updated from Revised NGC (Steinicke, 2026), which lists diameter at 60’."
 Cr 192,130.629167,-48.108333,7,,,25.1,IC 2395,,,,,,
 Cr 193,130.658333,-47.200556,4,,,,NGC 2660,,Melotte 92,,,,
 Cr 194,130.6375,-45.000556,2.7,,,,NGC 2659,,Melotte 91,,,,
@@ -231,12 +231,12 @@ Cr 229,160.735416666667,-64.3942,70,1.16666666666667,80,173.9,IC 2602,,Melotte 1
 Cr 230,160.983333,-59.55,5,,,,--,,,Trumpler 14,,,
 Cr 231,161.179167,-59.366667,15,,,,--,,,Trumpler 15,,,
 Cr 232,161.245833,-59.55,4,,,,--,,,,,,
-Cr 233,161.3175,-59.721389,10,,,,--,,,,,eta Carinae cluster,
+Cr 233,161.3175,-59.721389,10,,,,--,,,,,eta Carinae Cluster,
 Cr 234,161.3375,-59.75,3,,,,--,,,,,,
 Cr 235,164.1,-59.2,5,,,,--,,,Trumpler 17,,,
 Cr 236,164.320833,-61.11,10,,,,--,,,,,,
 Cr 237,164.890833,-60.336667,9,,,11.2,NGC 3496,,,,,,
-Cr 238,166.447917,-58.770278,55,,,,NGC 3532,,Melotte 103,,,,
+Cr 238,166.416666666667,-58.7333,50,1.25,75,,NGC 3532,,Melotte 103,,Caldwell 91,Pin Cushion Cluster,"Collinder 238: Coordinates updated from RNGC (Steinicke, 2026), which lists diameter of 50’.  Bailey and Melotte both estimated 60’.  Trumpler estimated 55’.  Collinder (1931) has Lundmark estimating 45’ x 25’ at 90 deg, and Collinder with 50’ x 40’ at 75 degree position angle.  Collinder’s estimates used here."
 Cr 239,167.58,-60.248333,6,,,,NGC 3572b,,,,,,
 Cr 240,167.58,-60.248333,1,,,,NGC 3572a,,,,,,
 Cr 241,167.866667,-60.666667,6,,,,--,,,Trumpler 18,,,
@@ -288,7 +288,7 @@ Cr 286,220.87375,-57.576944,5,,,,NGC 5715,,Melotte 128,,,,
 Cr 287,222.224583,-54.4975,7,,,,NGC 5749,,,,,,
 Cr 288,223.384167,-52.670556,3,,,,NGC 5764,,,,,,
 Cr 289,226.088333,-54.396389,39,,,,NGC 5822,,Melotte 130,,,,
-Cr 290,226.3775,-55.603611,12,,,,NGC 5823,,Melotte 131,,,,
+Cr 290,226.377083333333,-55.6036,12,1.5,359,,NGC 5823,,Melotte 131,,Caldwell 88,,"Coordinates updated from RNGC (Steinicke, 2026), which lists diameter as 12’.  Collinder (1931) has Lundmark estimating 12.5’ x 7.5’ at 0 degrees angle and Collinder himself with 12’ x 8’ at 0 degrees. Collinder’s estimates used here."
 Cr 291,231.86125,-54.528611,20,,,,NGC 5925,,,,,,
 Cr 292,237.4625,-57.619722,15,,,11.4,--,,,,,,
 Cr 293,238.035833,-56.472778,3,,,,NGC 5999,,Melotte 137,,,,
@@ -298,8 +298,8 @@ Cr 296,240.820833,-60.431667,12,,,,NGC 6025,,Melotte 139,,,,
 Cr 297,241.895833,-54.015,2,,,3,NGC 6031,,,,,,
 Cr 298,243.295833,-54.218333,12,,,,NGC 6067,,Melotte 140,,,,
 Cr 299,244.975,-54.966667,25,,,42.5,--,,,,,Harvard 10,Angular size updated in SIMBAD based on “2020A&A...633A..99C” which is “Clusters and mirages: cataloguing stellar aggregates in the Milky Way” (2020) by Anders and Cantat-Gaudin
-Cr 300,244.710417,-57.934444,12,,,,NGC 6087,,Melotte 141,,,,
-Cr 301,246.333333,-40.653611,40,,,,NGC 6124,,Melotte 145,,,,
+Cr 300,244.715833333333,-57.8997,20,1.33333333333333,15,,NGC 6087,,Melotte 141,,Caldwell 89,,"Coordinates updated from Revised NGC (Steinicke, 2026), which lists diameter as 15’.  Collinder (1931) has Lundmark estimating 20’ x 15’ at 15 degrees angle and Collinder himself with 15’ x 11’ at 125 degrees.  Lundmark’s estimates used here."
+Cr 301,246.321666666667,-40.6669,32,1.18518518518519,7,,NGC 6124,,Melotte 145,,Caldwell 75,,"Coordinates updated from Revised NGC (Steinicke, 2026).  Lundmark’s estimates used here for size and angle. Modern RNGC and SIMBAD list diameter at 40’."
 Cr 302,246.5,-26.216667,505,,,189,--,,,,,Antares Cluster,"Moving Group in Scorpius near Antares. Angular size updated in SIMBAD based on “2024A&A...686A..42H” which is “Improving the open cluster census III. Using cluster masses, radii, and dynamics to create a cleaned open cluster catalogue.” (2024) by Hunt and Refert"
 Cr 303,246.94375,-49.151111,6,,,,NGC 6134,,Melotte 146,,,,
 Cr 304,248.189583,-52.643889,29,,,,NGC 6152,,,,,,
@@ -308,12 +308,12 @@ Cr 306,248.519167,-44.045556,12,,,,NGC 6169,,,,,,
 Cr 307,248.833333,-51,5,,,,--,,,,,,
 Cr 308,248.946667,-45.643611,4,,,,NGC 6178,,,,,,
 Cr 309,250.099167,-43.366667,7,,,,NGC 6192,,Melotte 149,,,,
-Cr 310,250.334167,-48.7625,14,,,,NGC 6193,,,,,,
+Cr 310,250.334583333333,-48.7633,14,,,,NGC 6193,,,,Caldwell 82,,"Collinder 310: overlooked by Melotte, though typed as a cluster in the GC and NGC, this is the cluster between the heads of the Fighting Dragons of Ara.  Coordinates updated from RNGC (Steinicke, 2026), which lists diameter of 14’.  Collinder listed Lundmark’s estimates of dimensions as 20’ x 8’ at 70 degrees and Collinder’s as 20’ x 12’ at 90 degrees."
 Cr 311,251.030417,-47.4625,12,,,,NGC 6200,,,,,,
 Cr 312,251.539583,-47.016944,5,,,,NGC 6204,,,,,,
 Cr 313,252.367083,-53.728333,15,,,,NGC 6208,,,,,,
 Cr 314,252.347917,-44.731389,4,,,,NGC 6216,,Melotte 152,,,,"Trumpler (p. 175, 1930): “NGC 6216 – Melotte 152 should be identified with this [NGC 6216] and not with NGC 6222.” Trumpler lists 3.8 arc minutes angular diameter for NGC 6216. Collinder (1931, p. B37) notes that NGC 6222 (Mel. 152) and NGC 6216 are “probably one and the same.”  Archinal and Hynes (2003, pp. 175-176) conclude that NGC 6222 is an unidentifiable cluster of 20’ diameter observed by Herschel, but they agree with Trumpler and Collinder that NGC 6216 is the only cluster matching the location and dimensions recorded by all: from Herschel to Melotte to Trumpler and Collinder."
-Cr 315,253.545417,-41.824167,14,,,,NGC 6231,,Melotte 153,,,,
+Cr 315,253.540833333333,-41.825,16,1.23076923076923,359,,NGC 6231,,Melotte 153,,Caldwell 76,,"Coordinates updated from RNGC (Steinicke, 2026), which also lists diameter of 14’. Melotte’s estimate was more inclusive at 120’ (“Cluster of bright stars forming part of a larger irregular cluster extending over a field two degrees square.”).  Collinder (1931) has Lundmark and Collinder both estimating 16’ x 13’ at 0 degrees."
 Cr 316,253.875,-40.833333,105,,,,--,,,,,,
 Cr 317,253.889167,-39.460833,9,,,,NGC 6242,,Melotte 155,,,,
 Cr 318,254.25,-40.666667,60,,,,--,,,Trumpler 24,,,
@@ -326,7 +326,7 @@ Cr 324,256.171667,-37.985278,8,,,,NGC 6281,,Melotte 161,,,,
 Cr 325,259.047917,-39.425,5,,,,NGC 6318,,Melotte 167,,,,
 Cr 326,259.607083,-42.933889,10,,,,NGC 6322,,,,,,
 Cr 327,261.308333,-49.959722,10,,,,IC 4651,,,,,,
-Cr 328,261.37125,-48.422778,7.1,,,,NGC 6352,,Melotte 170,,,,
+Cr 328,261.371666666667,-48.4222,3,1.2,12,7.1,NGC 6352,,Melotte 170,,Caldwell 81,,"Collinder 328: Coordinates updated from RNGC (Steinicke, 2026), which lists diameter at 9’. This object is a globular cluster that was also listed by Melotte, who estimated its diameter as 2’.  Collinder’s notes indicate that its nature was unclear, “Lk: Shoulder effect or condensation in star field.  Cr: On FAC only a bright star whith [sic] some nebulosity around it.  FAP seems to favour its cluster character.” (p. B38, 1931).  Note: in the table on p. B16 there is a typo where Lundmark’s measurement is listed as “3.5 x 25,” which should read “3.5 x 2.5,” as indicated by Collinder’s estimate of 3’ x 2’.  Lundmark listed an elongation angle (PA) of 12 degrees and typed it as an uncertain globular cluster of 100 or so stars, where Colinder did not list an angle, star count or type for this object.  Lundmark’s estimates used here."
 Cr 329,261.2,-30,4,,,,--,,,Trumpler 25,,,
 Cr 330,260.99375,-26.353611,5,,,,NGC 6355,,,,,,
 Cr 331,262.125,-29.483333,17,,,,--,,,Trumpler 26,,,

@@ -71,27 +71,27 @@ C 69,258.4354,-37.1032,6.5,3.45833333333333,106,9.6,planetary nebula,NGC 6302,,,
 C 70,13.725,-37.6833,20,,,7.2,galaxy,NGC 300,,,Southern Pinwheel,,,O’Meara gives dimensions of 20’ x 13’ but no position angle.  Steinicke RNGC 2026 gives a position angle of 111 degrees.
 C 71,118.075,-38.55,20,,,5.8,open cluster,NGC 2477,Mel 78,Cr 165,,,,
 C 72,3.725,-39.1833,34,,,7.5,galaxy,NGC 55,,,String of Pearls,,,O’Meara gives dimensions of 34’ x 6.3’ but no position angle.  Steinicke RNGC 2026 gives a position angle of 108 degrees.
-C 73,78.525,-40.05,12,,,7.1,,,,,,,,
-C 74,151.925,-40.4333,0.8,,,9.2,,,,,,,,
-C 75,246.4,-40.6667,40,,,5.3,,,,,,,,
-C 76,253.5,-41.8,14,,,2.6,,,,,,,,
-C 77,201.375,-43.0167,16.7,,,6.6,,,,,,,,
-C 78,272,-43.7,15,,,6.3,,,,,,,,
-C 79,154.4,-46.4167,20,,,6.7,,,,,,,,
-C 80,201.7,-47.4833,55,,,3.9,,,,,,,,
-C 81,261.375,-48.4167,9,,,7.8,,,,,,,,
-C 82,250.325,-48.7667,14,,,4.8,,,,,,,,
-C 83,196.35,-49.4667,18.6,,,8.8,,,,,,,,
-C 84,206.6,-51.3667,11,,,7.2,,,,,,,,
-C 85,130.05,-53.0667,60,,,2.8,,,,,,,,
-C 86,265.175,-53.6667,31,,,5.3,,,,,,,,
-C 87,48.075,-55.2167,6.8,,,8.3,,,,,,,,
-C 88,226.425,-55.6,12,,,7.9,,,,,,,,
-C 89,244.725,-57.9,15,,,5.2,,,,,,,,
-C 90,140.35,-58.3167,0.2,,,9.7,,,,,,,,
-C 91,166.6,-58.6667,50,,,3.2,,,,,,,,
-C 92,160.95,-59.8667,120,,,4.5,,,,,,,,
-C 93,287.725,-59.9833,29,,,5.4,,,,,,,,
+C 73,78.52625,-40.0467,12,,,7.1,globular cluster,NGC 1851,Mel 30,,,,,"Coordinates updated from RNGC (Steinicke, 2026), which also lists diameter of 12’. Melotte’s estimate was 8’."
+C 74,151.7575,-40.4361,0.8,1.43333333333333,131,9.2,planetary nebula,NGC 3132,,,Southern Ring Nebula,Eight-Burst Nebula,,"Coordinates updated from RNGC (Steinicke, 2026), which lists diameter of 1.47’ vs O’Meara’s 84” x 53”.  HASH 4.6 lists position angle as 131 degrees (2008 citation) and angular dimensions of 86” x 60”."
+C 75,246.321666666667,-40.6669,40,,,5.3,open cluster,NGC 6124,Mel 145,Cr 301,,,,"Coordinates updated from RNGC (Steinicke, 2026), which also lists diameter of 40’. Melotte’s estimate was 25’.  Collinder (1931) has Lundmark with 32’ x 27’ at 7 degrees and Collinder with 25’ x 20’ at 35 degrees."
+C 76,253.540833333333,-41.825,14,,,2.6,open cluster,NGC 6231,Mel 153,Cr 315,False Comet Cluster,Crocodile Cluster,,"Coordinates updated from RNGC (Steinicke, 2026), which also lists diameter of 14’. Melotte’s estimate was more inclusive at 120’ (“Cluster of bright stars forming part of a larger irregular cluster extending over a field two degrees square.”).  Collinder (1931) has Lundmark and Collinder both estimating 16’ x 13’ at 0 degrees positon angle."
+C 77,201.370833333333,-43.0161,25.7,1.285,35,6.6,galaxy,NGC 5128,,,Centaurus A,Hamburger Galaxy,,"Coordinates updated from RNGC (Steinicke, 2026), which lists angular size of 25.7’ x 20’ at axis ratio of 1.29 and position angle of 35 degrees.  Updated dimensions and PA used here. O’Meara’s estimates given as 16.7’ x 13’."
+C 78,272.009166666667,-43.7111,15,,,6.3,globular cluster,NGC 6541,Mel 191,,,,,"Coordinates updated from RNGC (Steinicke, 2026), which lists diameter of 15’. Melotte estimated 7’."
+C 79,154.403333333333,-46.4106,20,,,6.7,globular cluster,NGC 3201,Mel 99,,,,,"Coordinates updated from RNGC (Steinicke, 2026), which lists diameter of 20’. Melotte estimated 15’."
+C 80,201.695833333333,-47.4808,55,,,3.9,globular cluster,NGC 5139,Mel 118,,Omega Centauri,,,"Coordinates updated from RNGC (Steinicke, 2026), which lists diameter of 55’. Melotte estimated 45’."
+C 81,261.371666666667,-48.4222,9,,,7.8,globular cluster,NGC 6352,Mel 170,Cr 328,,,,"Coordinates updated from RNGC (Steinicke, 2026), which lists diameter of 9’. Melotte estimated 2’."
+C 82,250.334583333333,-48.7633,14,,,4.8,open cluster,NGC 6193,,Cr 310,,,,"Coordinates updated from RNGC (Steinicke, 2026), which lists diameter of 14’. Melotte overlooked this cluster, which is situated between the “heads” of the Fighting Dragons Nebula in Ara."
+C 83,196.35875,-49.4628,19.8,4.95,43,8.8,galaxy,NGC 4945,,,Tweezers Galaxy,,,"Coordinates updated from RNGC (Steinicke, 2026), which lists dimensions as 19.8’ x 4’, axis ratio 4.95’ and position angle 43 degrees.  O’Meara (2002) lists dimensions of 18.6’ x 3.5’.  Steinicke’s values used here (TODO: compare with SGA 2020 if this galaxy is present in that data set)"
+C 84,206.610416666667,-51.3728,11,,,7.2,globular cluster,NGC 5286,Mel 121,,,,,"Coordinates updated from RNGC (Steinicke, 2026), which lists diameter of 11’. Melotte estimated 6’."
+C 85,130.075,-52.9167,60,,,2.8,open cluster,IC 2391,,Cr 191,Omicron Velorum Cluster,,,"Coordinates updated from RNGC (Steinicke, 2026), which lists diameter at 60’.  Collinder has Lundmark estimating it at 45’ x 40’ and 20 degree angle and his own estimate at 40’ x 25’ at 45 degree angle."
+C 86,265.172083333333,-53.6731,31,,,5.3,globular cluster,NGC 6397,Mel 176,,,,,"Coordinates updated from RNGC (Steinicke, 2026), which lists diameter of 31’. Melotte estimated 18’."
+C 87,48.06375,-55.2164,6.8,,,8.3,globular cluster,NGC 1261,Mel 19,,,,,"Coordinates updated from RNGC (Steinicke, 2026), which lists diameter of 6.8’. Melotte estimated 5’."
+C 88,226.377083333333,-55.6036,12,,,7.9,open cluster,NGC 5823,Mel 131,Cr 290,,,,"Coordinates updated from RNGC (Steinicke, 2026), which lists diameter of 12’. Melotte estimated 5’."
+C 89,244.715833333333,-57.8997,15,,,5.2,open cluster,NGC 6087,Mel 141,Cr 300,S Normae Cluster,,,"Coordinates updated from RNGC (Steinicke, 2026), which lists diameter of 15’. Melotte estimated 15’ as well."
+C 90,140.3556,-58.3113,0.24,1.10769230769231,10,9.7,planetary nebula,NGC 2867,,,,,,"RNGC (Steinicke, 2026) lists diameter of 0.4’.  O’Meara (2002) lists diameter of 11”, which is 0.2’. HASH 4.6 (2026) lists dimensions of 14.4” x 13” at a position angle of 10 degrees.  HASH dimensions and coordinates used here."
+C 91,166.416666666667,-58.7333,50,,,3.2,open cluster,NGC 3532,Mel 103,Cr 238,Pin Cushion Cluster,Wishing Well Cluster,,"Coordinates updated from RNGC (Steinicke, 2026), which lists diameter of 50’. Melotte estimated 60’."
+C 92,161.275,-59.8667,120,,,4.5,emission nebula,NGC 3372,,,Gum 33,RCW 53,,"Coordinates updated from RNGC (Steinicke, 2026), which lists diameter of 120’."
+C 93,287.715833333333,-59.9814,29,,,5.4,globular cluster,NGC 6752,Mel 218,,Starfish,Windmill,,"Coordinates updated from RNGC (Steinicke, 2026), which lists diameter of 29’. Melotte estimated 18’."
 C 94,193.4125,-60.3617,10,,,4.2,open cluster,NGC 4755,Mel 114,Cr 264,Jewel Box,Kappa Crucis,,"Coordinates updated from RNGC (Steinicke, 2026)."
 C 95,240.82375,-60.4314,15,,,5.5,open cluster,NGC 6025,Mel 139,Cr 296,,,,"Coordinates updated from RNGC (Steinicke, 2026)."
 C 96,119.516666666667,-60.7533,22,,,3.5,open cluster,NGC 2516,Mel 82,Cr 172,Southern Beehive,,,"Coordinates updated from RNGC (Steinicke, 2026).  The 22’ diameter seems small.  Skiff’s note in Archinal and Hynes (p. 69, Table 4.1, 2003) says “Too large to check.”  Melotte’s 60’ looks a better fit in wide field view.  Lundmark estimated 60’ as well.  Collinder estimated 35’ x 30’ at 140 degrees position angle."
@@ -103,7 +103,7 @@ C 101,287.442083333333,-63.8567,20.8,1.56,15,8.6,galaxy,NGC 6744,,,,,,"Coordinat
 C 102,160.735416666667,-64.3942,100,,,1.9,open cluster,IC 2602,Mel 102,Cr 229,Southern Pleiades,Theta Carinae Cluster,,"Coordinates updated from RNGC (Steinicke, 2026) and diameter of 100’ is from Archinal and Hynes (2003), O’Meara (2002) and Steinicke RNGC 2026, yet Melotte’s 70’ is a much closer fit visually, encompassing the main object while not overlapping with nearby denser open cluster, Melotte 101 aka Collinder 227.  Collinder (1931) has Lundmark’s estimate at 80’ x 50’ at 80 degrees and Collinder with 60’ x 50’ at 85 degree angle.  O’Meara’s 100’ used here for his catalog."
 C 103,84.6770833333333,-69.1008,30,1.5,,4,emission nebula,NGC 2070,,,Tarantula Nebula,,,"O’Meara gives dimensions of 30’ x 20’ for the nebula, but no position angle.  Coordinates updated from Steinicke RNGC 2026, who gives same dimensions as O’Meara, but no position angle."
 C 104,15.8095833333333,-70.8478,14,,,6.4,globular cluster,NGC 362,Mel 4,,,,,"Coordinates updated from RNGC (Steinicke, 2026), which agrees in diameter of 14’.  Melotte included a few globular clusters in his 1915 catalog and this is one of them, which he listed with a diameter of 10’.  Collinder filtered out most of the globular clusters in his 1931 catalog because Shapley had just published a thorough study of them in 1930."
-C 105,194.895833333333,-70.8742,13.5,,,8.4,globular cluster,NGC 4833,Mel 115,,The Southern Butterfly,,,"Coordinates updated from RNGC (Steinicke, 2026), which lists diameter of 14’.   Melotte included a few globular clusters in his 1915 catalog and this is another one of them, which he listed with a diameter of 6’."
+C 105,194.895833333333,-70.8742,13.5,,,8.4,globular cluster,NGC 4833,Mel 115,,Southern Butterfly,,,"Coordinates updated from RNGC (Steinicke, 2026), which lists diameter of 14’.   Melotte included a few globular clusters in his 1915 catalog and this is another one of them, which he listed with a diameter of 6’."
 C 106,6.02166666666667,-72.0803,50,,,3.95,globular cluster,NGC 104,Mel 1,,47 Tucanae,,,"Coordinates updated from RNGC (Steinicke, 2026), which lists diameter of 50’.   Melotte included a few globular clusters in his 1915 catalog and this is another one of them, which he listed with a diameter of 42’."
 C 107,246.4525,-72.2011,10.7,,,9.2,globular cluster,NGC 6101,Mel 143,,,,,"Coordinates updated from RNGC (Steinicke, 2026), which lists diameter of 5’.   Melotte included a few globular clusters in his 1915 catalog and this is another one of them, which he listed with a diameter of 5’."
 C 108,186.439166666667,-72.6586,5,,,7.2,globular cluster,NGC 4372,Mel 112,,,,,"Coordinates updated from RNGC (Steinicke, 2026), which lists diameter of 5’.   Melotte included a few globular clusters in his 1915 catalog and this is another one of them, which he listed with a diameter of 12’."
