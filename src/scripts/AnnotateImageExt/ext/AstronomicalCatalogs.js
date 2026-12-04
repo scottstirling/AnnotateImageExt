@@ -1388,8 +1388,8 @@ var VizierCatalog = class extends CatalogWithMagnitudeFilters
          if ( typeof( this.outputFileName ) == "string" )
             if ( !this.outputFileName.isEmpty() )
                if ( File.exists( this.outputFileName ) )
-                   // File.remove( this.outputFileName ); // DEBUG: comment out this line to preserve tmp Vizier response files
-	           console.writeln("Vizier response file: "+this.outputFileName); // DEBUG
+                   File.remove( this.outputFileName ); // DEBUG: comment out this line to preserve tmp Vizier response files
+	           // console.writeln("Vizier response file: "+this.outputFileName); // DEBUG
       }
       catch ( x )
       {
