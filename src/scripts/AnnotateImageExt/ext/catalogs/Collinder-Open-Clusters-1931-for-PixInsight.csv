@@ -222,8 +222,8 @@ Cr 220,156.466667,-57.926389,6,,,13.1,NGC 3247,,,,,,
 Cr 221,156.630417,-60.678333,2,,,,NGC 3255,,,,,,
 Cr 222,156.9,-57.670278,7,,,,IC 2581,,,,,,
 Cr 223,157.6,-60.083333,9,,,,--,,,,,,
-Cr 224,158.974167,-58.236111,5,,,13,NGC 3293,,Melotte 100,,,,
-Cr 225,159.327917,-58.66,5,,,,NGC 3324,,,,,,
+Cr 224,158.9625,-58.23,13,,,13,NGC 3293,,Melotte 100,,,,"Collinder 224: Coordinates updated from RNGC (Steinicke, 2026), which lists diameter of 5’, but Melotte’s estimate of 8’ is a better fit visually.  Collinder (p. B11, 1931) only has estimates from Lundmark, which match Melotte at 8’ x 8’.  SIMBAD (11/2026) angular dimension of 13’ used here for best fit."
+Cr 225,159.32543193,-58.62443741,10.5,,,,NGC 3324,,,,,,"Collinder 225: Coordinates updated from Hunt and Reffert (2024).  Steinicke (RNGC, 2026) lists diameter of 16’ and other dimensions for the associated emission nebula NGC 3324 (aka Gum 31).  Collinder (p. B11, 1931) estimates from Lundmark and Collinder for the cluster itself are both 5’ x 5’.  Collinder’s note (p. B32, 1931) says “On UOC 44.  Faint. Not on FAC.  Seen by J. Herschel.”  Hunt and Reffert confirmed the cluster via Gaia data and their center coordinates visually align better than relying on the center for NGC 3324.  Hunt and Reffert tidal radius estimate (multiplied by 120 for diameter in arc minutes) used here as it maps well visually. "
 Cr 226,159.697917,-54.115556,6,,,,NGC 3330,,,,,,
 Cr 227,160.527135469331,-65.0903027291409,20,1.33333333333333,155,,--,,,,,,"Collinder 227: Melotte 101 original diameter 15’ is tight. Collinder (1931) has Lundmark estimating 17’ x 14’ at 165 deg, and Collinder with 20’ x 15’ at 155 degree position angle.  Collinder’s measurements used here as best visual fit."
 Cr 228,160.516667,-59.916667,14,,,,--,,,,,,
