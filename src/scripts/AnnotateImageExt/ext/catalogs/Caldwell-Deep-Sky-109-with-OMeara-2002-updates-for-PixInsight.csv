@@ -1,10 +1,10 @@
 id,alpha,delta,diameter,axisRatio,posAngle,magnitude,type,NGC,Melotte,Collinder,Long name,Other ref,simbadDiameter,Note
 C 1,11.875,85.2583,15,,,7.1,open cluster,NGC 188,Mel 2,Cr 6,Polarissima cluster,Raab 1,32.6,"Coordinates updated / corrected and aligned with RNGC, etc.  Diameter in O’Meara, RNGC and others is 15’ but SIMBAD has 32.6’ from 2020A&A...633A..99C."
-C 2,3.25,72.5333,0.6,,,12.3,planetary nebula,NGC 40,,,Bow-tie Nebula,,,
+C 2,3.25426,72.52197,0.933333333333333,1.65,15,12.3,planetary nebula,NGC 40,,,Bow-tie Nebula,,,"Coordinates, axis ratio and position angle updated from HASH 4.6 (12/2026)"
 C 3,184.175,69.4667,19.6,,,9.6,galaxy,NGC 4236,,,,,,
 C 4,315.397916666667,68.1694,18,,,7.7,reflection nebula,NGC 7023,,,Iris Nebula,VdB 139,,"SJ O’Meara (2002) gives angular dimensions with maj and min axes: 10’ x 8’, but no position angle.  Wolfgang Steinicke in his RNGC (2026) gives diameter of 10’ for NGC 7023, which he has classified as “EN” (emission nebula), due to historical presence in Lynds’ Catalog of Bright Nebulae, but, it is clearly primarily a reflection nebula (at least visually), aka LBN 487 aka vdB 139.  Center coordinates updated from RNGC (Steinicke, 2026).  Diameter in Archinal and Hynes (2003) is given as 18’ and that is a better, more accommodating fit for the visible extent of the reflection nebula.  MWSC (Kharchenko, 2013) does not contain a cluster reference here, which implies that Cr 427 and Cr 429 controvery is moot, as neither references a real open cluster at this location.  Going back to Collinder (1931), Cr 427 is listed as class “Pleiades,” no known NGC id, 5’ x 3’ at 100 degrees angle, and only shows measurements from Lundmark, while Cr 429 is listed as class “Nebulous cluster,” alias to NGC 7023 and dimensions 5’ x 4.5’ at 170 degrees angle (again, only Lundmark measurement listed).  The only location difference in Collinder’s catalog between the two objects is 1 arc minute in RA greater for Cr 429 and the galactic coordinates given are 100% identical for both.  Magnitude for Cr 427 is listed as 13.8 while Cr 429 is 7.1 – quite a substantial difference in brightness!  Cr 427 is listed with star count (N) of 30; Cr 429 of 15.  The other main difference between these objects in Collinder (1931) is CsubM, what he calls “areal luminosity” (pp. A26 -27), which is an arbitrary, subjective scale ranging from 0.0 to 0.1, but in the catalog the values range from negative numbers to 100, which (100) seems is meant equivalent to the maximum possible – that in mind, Cr 427 is given areal magnitude of 0.0 and Cr 429 that of 100+/-.  Useful is the note (p. B42) where Collinder says about Cr 427 “20h58m.3, +67 46’. […] On Milky Way 60” plate Pease.  Observed by Lundmark; cluster appearance might possibly be due to dark areas around.”  I have to agree that due to the absorption nebula around the Iris reflection, there are stars sprinkled around it, which may appear to be clustered but could just look that way due to the distribution of the dark nebula.  His note for Cr 429 (p. B43) says “NGC 7023. […]  Sir William Herschel describes: st 7 in eF, eL and neby.  Very faint on FAC, observed by Lundmark, on MW 60” by Pease.  There may be some doubt as to its cluster character, but probably it should be included.”"
 C 5,56.7,68.1,16.1,,,7.9,galaxy,IC 342,,,Hidden Galaxy,,,
-C 6,269.65,66.6333,0.5,,,8.1,planetary nebula,NGC 6543,,,Cat’s Eye Nebula,,,
+C 6,269.63919,66.633,0.508333333333333,1.67,22,8.1,planetary nebula,NGC 6543,,,Cat’s Eye Nebula,,,"Coordinates, axis ratio and position angle updated from HASH 4.6 (12/2026)"
 C 7,114.225,65.6,23.8,,,7.3,galaxy,NGC 2403,,,Fireworks Galaxy,,,
 C 8,22.375,63.3,7,,,9.5,open cluster,NGC 559,,Cr 13,Ghost’s Goblet,,,
 C 9,344.2,62.6167,50,,,10,emission nebula,,,,Cave Nebula,Sh 2-155,,
@@ -13,31 +13,31 @@ C 11,350.175,61.2,15,,,10,emission nebula,NGC 7635,,,Bubble Nebula,,,
 C 12,308.7,60.15,11.2,,,8.8,galaxy,NGC 6946,,,Firecracker Galaxy,,,
 C 13,19.775,58.3333,20,,,6.4,open cluster,NGC 457,Mel 7,Cr 12,ET Cluster,Phi Cas Cluster,,
 C 14,35,57.1333,60,,,4.5,open cluster,,,,Double Cluster,,,"Double Cluster in Perseus, the west and east pair of NGC 869 and NGC 884, aka Mel 13 and Mel 14, aka Col 24 and Col 25."
-C 15,296.2,50.5167,0.5,,,8.5,planetary nebula,NGC 6826,,,Blinking Planetary,,,
+C 15,296.20068,50.52509,0.45,1.13,125,8.5,planetary nebula,NGC 6826,,,Blinking Planetary,,,"Coordinates, axis ratio and position angle updated from HASH 4.6 (12/2026)"
 C 16,333.825,49.8833,30,,,6.4,open cluster,NGC 7243,Mel 240,Cr 448,,,,
 C 17,8.3,48.5,17.8,,,9.5,galaxy,NGC 147,,,,,,
 C 18,9.75,48.3333,17,,,9.2,galaxy,NGC 185,,,,,,
 C 19,328.375,47.2667,10,,,9.3,emission nebula,IC 5146,,Cr 470,Cocoon Nebula,,,Caldwell 19 refers to the combination of the emission nebula (IC 5146) and open cluster (Cr 470) centered at this location.
 C 20,314.7,44.3333,100,,,3.8,emission nebula,NGC 7000,,,North America Nebula,,,
 C 21,187.05,44.1,5.4,,,9.6,galaxy,NGC 4449,,,Box Galaxy,,,
-C 22,351.475,42.55,0.5,,,8.3,planetary nebula,NGC 7662,,,Light Blue Snowball,,,
+C 22,351.47485,42.53473,0.508333333333333,,,8.3,planetary nebula,NGC 7662,,,Light Blue Snowball,,,"Coordinates, axis ratio and position angle updated from HASH 4.6 (12/2026)"
 C 23,35.65,42.35,12.2,,,9.9,galaxy,NGC 891,,,Outer Limits Galaxy,,,The long name seems to originate with S.J. O’Meara’s Caldwell book (2002).
 C 24,49.95,41.5167,3.2,,,11.9,galaxy,NGC 1275,,,Perseus A,,,
 C 25,114.525,38.8833,4.6,,,10.4,globular cluster,NGC 2419,,,Intergalactic Wanderer,,,
 C 26,184.375,37.8167,15.8,,,10.4,galaxy,NGC 4244,,,Silver Needle Galaxy,,,
 C 27,303,38.35,18,,,8.8,emission nebula,NGC 6888,,,Crescent Nebula,,,
-C 28,29.45,37.6833,75,,,5.7,open cluster,NGC 752,Mel 12,Cr 23,,,,Rare open cluster in Andromeda constellation.
+C 28,29.3958333333333,37.8333,75,,,5.7,open cluster,NGC 752,Mel 12,Cr 23,,,,"Coordinates updated from RNGC (Steinicke, 2026), which lists diameter as 75’.  A rare, large open cluster in Andromeda constellation."
 C 29,197.725,37.05,5.6,,,9.8,galaxy,NGC 5005,,,,,,
 C 30,339.275,34.4167,9.7,,,9.5,galaxy,NGC 7331,,,,,,
 C 31,79.1225,34.3561,30,,,9.2,reflection nebula,IC 405,,,Flaming Star Nebula,,,IC 405 is a reflection nebula associated with emission nebula.  Coordinates updated from Steinicke RNGC 2026.
 C 32,190.525,32.5333,14.7,,,9.2,galaxy,NGC 4631,,,Whale Galaxy,,,
-C 33,314.1,31.7167,60,,,7.5,super nova remnant,NGC 6992,,,Veil Nebula (E),Network Nebula,,"SJ O’Meara (2002) lists NGC 6992, NGC 6995 and IC 1340 together as Caldwell 33."
-C 34,311.425,30.7167,70,,,7.9,super nova remnant,NGC 6960,,,Veil Nebula (W),Witch’s Broom,,
+C 33,314.1,31.7167,60,,,7.5,super nova remnant,NGC 6992,,,Eastern Veil Nebula,Network Nebula,,"SJ O’Meara (2002) lists NGC 6992, NGC 6995 and IC 1340 together as Caldwell 33."
+C 34,311.425,30.7167,70,,,7.9,super nova remnant,NGC 6960,,,Western Veil Nebula,Witch’s Broom,,
 C 35,195.025,27.9833,2.8,,,11.535,galaxy,NGC 4889,,,,,,
 C 36,189,27.9667,11.3,,,10,galaxy,NGC 4559,,,,,,
 C 37,303,26.4833,20,,,8.1,open cluster,NGC 6885,,Cr 417,,,,"SJ O’Meara (2002) documents uncertainty historically between the coordinates and diameters of NGC 6882 and NGC 6885 and put in substantial effort to clarify it, deciding that NGC 6882 is either a duplicate of NGC 6885 or an error in coordinates originating with Herschel."
 C 38,189.075,25.9833,16.2,,,9.6,galaxy,NGC 4565,,,Needle Galaxy,Flying Saucer,,
-C 39,112.3,20.9167,0.7,,,9.2,planetary nebula,NGC 2392,,,Eskimo Nebula,Clown-Face Nebula,,
+C 39,112.29487,20.91179,0.766666666666667,,,9.2,planetary nebula,NGC 2392,,,Eskimo Nebula,Clown-Face Nebula,,"Coordinates, diameter updated from HASH 4.6 (12/2026)"
 C 40,170.025,18.35,3,,,11,galaxy,NGC 3626,,,,,,
 C 41,66.70816417,16.0809255,330,,,0.5,open cluster,,Mel 25,Cr 50,Hyades,Taurus Moving Cluster,,"Hyades center coordinates were traditionally centered on Prima Hyadum aka gamma Tauri with a visual diameter ranging from 330’ (Melotte) to 360’ (Collinder), but Gaia astrometric and photometric analysis in the early 2020’s places its center closer to the pair of theta Tauri with a vast diameter of 24 degrees. The coordinate center used here is from Hunt and Reffert’s Gaia informed analysis of 2024."
 C 42,315.375,16.1833,3.6,,,10.6,globular cluster,NGC 7006,,,,,,
@@ -53,11 +53,11 @@ C 51,16.2,2.1167,18.8,,,9.2,galaxy,IC 1613,,,The Scarecrow,,,
 C 52,192.15,-5.8,7.1,,,9,galaxy,NGC 4697,,,,,,
 C 53,151.3,-7.7167,7,,,8.9,galaxy,NGC 3115,,,The Spindle,,,
 C 54,120.007083333333,-10.7697,12,,,7.6,open cluster,NGC 2506,Mel 80,Cr 170,,,,"Coordinates updated from RNGC (Steinicke, 2026)"
-C 55,316.045,-11.3631,1,,,8,planetary nebula,NGC 7009,,,Saturn Nebula,Ghost of Saturn Nebula,,O’Meara gives dimensions of 44” x 23” but no position angle.  Coordinates updated from Steinicke RNGC 2026
-C 56,11.75,-11.8833,4.6,,,10.9,planetary nebula,NGC 246,,,Skull Nebula,,,"O’Meara gives dimensions of 4.6’ x 4.1’ but no position angle.  He gives the common name “Pac-Man Nebula,” but NGC 281 is also commonly known as the Pac-Man Nebula and NGC 246 more commonly known as The Skull Nebula."
+C 55,316.04532,-11.3634,0.466666666666667,1.27272727272727,80,8,planetary nebula,NGC 7009,,,Saturn Nebula,Ghost of Saturn Nebula,,O’Meara gives dimensions of 44” x 23” but no position angle.  Coordinates updated from Steinicke RNGC 2026.  Axis ratio from HASH 4.6 (12/2026)
+C 56,11.76395,-11.87196,4.33333333333333,,,10.9,planetary nebula,NGC 246,,,Skull Nebula,,,"O’Meara gives dimensions of 4.6’ x 4.1’ but no position angle.  He gives the common name “Pac-Man Nebula,” but NGC 281 is also commonly known as the Pac-Man Nebula and NGC 246 more commonly known as The Skull Nebula."
 C 57,296.225,-14.8,15,,,7.9,galaxy,NGC 6822,,,Barnard’s Galaxy,,,
 C 58,109.45,-15.6167,14,,,7,open cluster,NGC 2360,Mel 64,Cr 134,Caroline’s Cluster,,,
-C 59,156.2,-18.6333,0.5,,,7.3,planetary nebula,NGC 3242,,,Ghost of Jupiter,,,O’Meara gives dimensions of 45” x 36” but no position angle.
+C 59,156.19225,-18.64229,0.525,,,7.3,planetary nebula,NGC 3242,,,Ghost of Jupiter,,,O’Meara gives dimensions of 45” x 36” but no position angle.
 C 60,180.475,-18.8667,11.2,,,10.5,galaxy,NGC 4038,,,The Antennae (NW),,,O’Meara gives dimensions of 11.2’ x 5.9’ but no position angle.
 C 61,180.475,-18.8833,9.8,,,11.2,galaxy,NGC 4039,,,The Antennae (SE),,,O’Meara gives dimensions of 9.8’ x 4.5’ but no position angle.
 C 62,11.775,-20.7667,22,,,8.9,galaxy,NGC 247,,,Milkweed Seed Galaxy,,,O’Meara gives dimensions of 22.2’ x 6.7’ but no position angle.
