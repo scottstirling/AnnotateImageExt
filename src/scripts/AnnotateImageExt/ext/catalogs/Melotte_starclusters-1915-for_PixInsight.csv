@@ -55,7 +55,7 @@ Mel 53,102.235271580055,-36.0137936389602,2,NGC 2298,,,I,,
 Mel 54,102.935687334746,0.464788181785428,15,NGC 2301,,Cr 119,III,,
 Mel 55,103.757721323657,18.0078093238796,4,NGC 2304,,Cr 120,III,,
 Mel 56,104.012939913852,-7.19576454746848,3,NGC 2309,,Cr 122,III,,
-Mel 57,107.597582071865,75.2304301701218,6,NGC 2314,,,II,,Mel 57 is a galaxy but Melotte was unsure and described it as “Not very well defined.”
+Mel 57,107.597582071865,75.2304301701218,6,NGC 2314,,,II,,Mel 57 aka NGC 2314 is a galaxy but Melotte was unsure and described it as “Not very well defined.”
 Mel 58,105.752557713968,-8.34553169618921,16,NGC 2323,M 50,Cr 124,II,,"Mel 58 note: “M. 50.  A large, open cluster of fairly bright stars.  Similar to NGC 2287.”  NGC 2287 is aka Messier 41 and cataloged here as Melotte 52. "
 Mel 59,106.04126397417,1.05217857541839,9,NGC 2324,,Cr 125,II,,
 Mel 60,106.636245381948,-10.0872141126614,10,NGC 2335,,Cr 127,III,,
@@ -63,18 +63,18 @@ Mel 61,107.08150350241,-13.1748410086594,10,NGC 2345,,Cr 129,III,,
 Mel 62,108.635255306523,-10.3057935993773,20,NGC 2353,,Cr 130,III,,
 Mel 63,109.235996371036,13.7730425092266,6,NGC 2355,,Cr 133,II,,
 Mel 64,109.43417796334,-15.6300627380258,12,NGC 2360,,Cr 134,II,,
-Mel 65,109.687015058074,-24.9495018981818,6,NGC 2362,,Cr 136,III,,Northern Jewel Box
+Mel 65,109.687015058074,-24.9495018981818,6,NGC 2362,,Cr 136,III,Northern Jewel Box,
 Mel 66,111.561440122855,-47.734761670149,10,--,,Cr 147,II,,"Mel 66 note: “A distinct cluster of faint stars.  Not in NGC or Bailey.”  Collinder (p. B30, 1931) notes: “Cannot be identified on Lund FAC 31 or 32. Melotte finds it a distinct cluster on FAP.”"
 Mel 67,114.064858683174,-20.6055510297544,8,NGC 2421,,Cr 151,II,,
-Mel 68,114.14987444199,-14.4893719708368,25,NGC 2422,,Cr 152,II,,
-Mel 69,114.608228196634,21.57471186899,7,NGC 2420,,Cr 154,II,,
-Mel 70,114.28098708359,-13.8571785777749,20,NGC 2423,,Cr 153,III,,
-Mel 71,114.3829,12.065,9,--,,Cr 155,II,,"Mel 71 note: “A small, well-defined cluster of faint stars.  Condensed towards centre.”  Coordinates and diameter updated from SIMBAD (11/2026)."
-Mel 72,114.6179,-10.6981,6.4,--,,Cr 156,III,,"Mel 72 note: “A small, loose clustering of faint stars.  Not well defined.”  Collinder (p. B31, 1931) notes: “Triangular shape.”  Coordinates and diameter updated from SIMBAD for Melotte 72 entry (11/2026)."
+Mel 68,114.145833333333,-14.4797,25,NGC 2422,M 47,Cr 152,II,,"Mel 68: formerly lost Messier object (M 47) due to an incorrect sign in Messier’s coordinates, re-discovered in 1959 to be the missing Messier object by T.F. Morris when he switched the declination from positive to negative. Due to the historical error, it had two entries in the NGC, which have since been marked as duplicates.  The duplicate entry is NGC 2478.  Coordinates updated from RNGC (Steinicke, 2026), which has diameter as 25’."
+Mel 69,114.599166666667,21.5742,7,NGC 2420,,Cr 154,II,,"Coordinates updated from Revised NGC (Steinicke, 2026), which lists diameter of 6’."
+Mel 70,114.277916666667,-13.8714,20,NGC 2423,,Cr 153,III,,"Coordinates updated from Revised NGC (Steinicke, 2026), which lists diameter of 12’."
+Mel 71,114.375,-12.066667,8,--,,Cr 155,II,,"Mel 71 note: “A small, well-defined cluster of faint stars.  Condensed towards centre.”"
+Mel 72,114.6179,-10.6981,5,--,,Cr 156,III,,"Mel 72 note: “A small, loose clustering of faint stars.  Not well defined.”  Collinder (p. B31, 1931) notes: “Triangular shape.”  Coordinates updated from SIMBAD for Melotte 72 entry (11/2026)."
 Mel 73,115.231811671157,-19.0824953808601,4,NGC 2432,,Cr 157,III,,
 Mel 74,115.220358477053,-31.6496691470713,9,NGC 2439,,Cr 158,II,,
-Mel 75,115.448168637927,-14.8175536485862,24,NGC 2437,M 46,Cr 159,II,,
-Mel 76,116.159749953522,-23.8742017893487,25,NGC 2447,M 93,Cr 160,II,,
+Mel 75,115.445,-14.81,24,NGC 2437,M 46,Cr 159,II,,"Coordinates updated from Revised NGC (Steinicke, 2026), which lists diameter of 20’."
+Mel 76,116.125,-23.8567,25,NGC 2447,M 93,Cr 160,II,,"Coordinates updated from Revised NGC (Steinicke, 2026)"
 Mel 77,117.237985243389,-21.3001503290392,5,NGC 2455,,Cr 163,III,,
 Mel 78,118.064448239183,-38.5414988516136,25,NGC 2477,,Cr 165,II,,
 Mel 79,119.049052025083,-30.0661341770112,7,NGC 2489,,Cr 169,II,,
@@ -95,7 +95,7 @@ Mel 93,131.404002826727,-48.782039866204,15,NGC 2670,,Cr 200,III,,
 Mel 94,132.818473025427,11.809778754455,15,NGC 2682,M 67,Cr 204,II,,
 Mel 95,137.990028363703,-64.8622147505082,5,NGC 2808,,,I,,
 Mel 96,139.008607222824,-36.6171119859471,9,NGC 2818,,Cr 206,II,,
-Mel 97,141.8625,-56.9567,20,(IC 2488),,Cr 208,III,,"Mel 97 note: “A loose clustering of fairly bright stars.” No diameter given so defaulting to 20 arc minutes from Collinder’s Cr 208.  Collinder (B33, 1931) notes for Cr 208: “IC 2488. Mel. 87; Rb 83.”  Coordinates updated from Revised NGC (Steinicke, 2026)."
+Mel 97,141.8625,-56.9567,25,(IC 2488),,Cr 208,III,,"Mel 97 note: “A loose clustering of fairly bright stars.” No diameter given by Melotte for this object either in angular dimensions or description.  Collinder (B33, 1931) notes for Cr 208: “IC 2488. Mel. 87; Rb 83.  -- D[iameter]: Rb 43’; Lk 25’; Cr 25’.”  Coordinates updated from Revised NGC (Steinicke, 2026) for IC 2488.  However, note Collinder’s further commentary in the same note: “Might possibly be identical with NGC 2899 if this cluster is 1 degree wrong in declination.”  Here adopted Collinder and Lundmark’s agreement on the major axis estimate of 25’.  Steinicke’s RNGC has 18’ for diameter."
 Mel 98,150.679866046866,-60.1169846109581,30,NGC 3114,,Cr 215,II,,
 Mel 99,154.400585087544,-46.4000651635352,15,NGC 3201,,,I,,
 Mel 100,158.9625,-58.23,8,NGC 3293,,Cr 224,III,,"Coordinates updated from RNGC (Steinicke, 2026), which lists diameter of 5’, but Melotte’s estimate is a better fit visually."

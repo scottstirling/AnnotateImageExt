@@ -148,25 +148,25 @@ Cr 146,111.825,-24.033333,5,,,,--,,,Trumpler 7,,,
 Cr 147,111.595833,-47.666667,10,,,10.6,--,,Melotte 66,,,,
 Cr 148,112.012083,-11.719722,10,,,,NGC 2396,,,,,,
 Cr 149,112.351667,-13.966111,2,,,,NGC 2401,,,,,,
-Cr 150,113.303333,-15.453889,4,,,,NGC 2414,,,,,,
+Cr 150,113.303333333333,-15.4539,6,,,,NGC 2414,,,,,,"Coordinates updated from Revised NGC (Steinicke, 2026), which lists diameter of 6’, adopted here."
 Cr 151,114.049167,-20.612222,10,,,,NGC 2421,,Melotte 67,,,,
-Cr 152,114.145833,-14.4825,29,,,,NGC 2422,,Melotte 68,,,,
-Cr 153,114.277917,-13.871389,19,,,,NGC 2423,,Melotte 70,,,,
-Cr 154,114.599583,21.574167,10,,,6.4,NGC 2420,,Melotte 69,,,,
-Cr 155,114.375,-12.066667,9,,,9,--,,Melotte 71,,,,
+Cr 152,114.145833333333,-14.4797,37,,,,NGC 2422,Messier 47,Melotte 68,,,,"Coordinates updated from Revised NGC (Steinicke, 2026).  Collinder and Lundmark agreed on major axis width with Lk 30’ x 24’ at 65 degree angle and Collinder 30’ x 18’ at 48 degrees.  Hunt and Reffert’s (2024) Gaia 3 analysis shows this cluster’s core diameter to be about 30’ with a tidal radius of 113’.  Collinder’s notes (p. B30, 1931) cite Bailey as estimating a diameter of 40’.  Testing visual annotation, about 37’ is a better fit visually adopted here."
+Cr 153,114.277916666667,-13.8714,19,,,,NGC 2423,,Melotte 70,,,,"Coordinates updated from Revised NGC (Steinicke, 2026), which lists diameter of 12’."
+Cr 154,114.599166666667,21.5742,10,,,6.4,NGC 2420,,Melotte 69,,,,"Coordinates updated from Revised NGC (Steinicke, 2026), which lists diameter of 6’."
+Cr 155,114.375,-12.066667,8,,,9,--,,Melotte 71,,,,"Collinder 155: Lundmark estimated major axis of 8’ in agreement with Melotte 71, while Collinder estimated major axis of 6’.  Collinder noted Raab’s estimate of 14’."
 Cr 156,114.6179,-10.6981,6.4,,,,--,,Melotte 72,,,,Collinder 156 and 467 are most likely duplicates referring to Melotte 72. See note for Cr 467.  Coordinates and diameter here from SIMBAD data for Melotte 72 (11/2026).
-Cr 157,115.224167,-19.085833,7,,,7.4,NGC 2432,,Melotte 73,,,,
-Cr 158,115.189167,-31.6925,10,,,,NGC 2439,,Melotte 74,,,,
-Cr 159,115.445,-14.81,27,,,,NGC 2437,Messier 46,Melotte 75,,,,
-Cr 160,116.121667,-23.853056,22,,,24.2,NGC 2447,Messier 93,Melotte 76,,,,
+Cr 157,115.220833333333,-19.0767,7,,,7.4,NGC 2432,,Melotte 73,,,,"Collinder 157: Coordinates updated from Revised NGC (Steinicke, 2026), which lists diameter of 7’, adopted here.  Collinder (p. B31, 1931) could not discern it on the Franklin-Adams Charts he used, but Melotte and Lundmark using the Franklin-Adams Plates estimated it at 4’ and Trumpler at 4.5’."
+Cr 158,115.189166666667,-31.6925,10,,,,NGC 2439,,Melotte 74,,,,"Collinder 158: Coordinates updated from Revised NGC (Steinicke, 2026), which lists diameter of 9’.  Collinder (p. B31, 1931) estimated a diameter of 10’ while Melotte, Lundmark, Raab and Trumpler put it at about 9’.  Collinder noted “Includes [...] R Puppis.  Excentric [sic] rings, shell-like. Fine cluster.”"
+Cr 159,115.445,-14.81,27,,,,NGC 2437,Messier 46,Melotte 75,,,,"Collinder 159: Coordinates updated from Revised NGC (Steinicke, 2026), which lists diameter of 20’.  Collinder (p. B31, 1931) cites Bailey as estimating a major axis of 40’, which is pretty good visually.  Melotte estimated a diameter of 24’.  Raab calculated a diameter of 33’.  Lundmark estimated 28’; Trumper 27’; Collinder himself 30’.  Collinder noted (p. B31, 1931) “Curious cluster.  Includes planetary nebula.”  The planetary nebula within is cataloged as NGC 2438 and has been shown by Gaia data analysis of its central star to be an unrelated line-of-site coincidence around 4,000 light years closer to Earth than the open cluster behind it."
+Cr 160,116.125,-23.8567,22,,,24.2,NGC 2447,Messier 93,Melotte 76,,,,"Coordinates updated from Revised NGC (Steinicke, 2026)"
 Cr 161,116.3125,-37.9675,45,,,,NGC 2451,,,,,,
 Cr 162,116.892083,-27.194722,5,,,,NGC 2453,,,,,,
 Cr 163,117.244167,-21.298056,7,,,,NGC 2455,,Melotte 77,,,,
-Cr 164,118.122917,-26.43,15,,,,NGC 2467,,,,,,
+Cr 164,118.108333333333,-26.4367,16,,,,NGC 2467,,,,,,"Collinder 164: Coordinates updated from Revised NGC (Steinicke, 2026), which types the object as OCL+EN, but does not list a diameter or any angular dimensions.  The emission nebula component is Sh 2-311.  The open cluster is Collinder 164, which Lundmark estimated at 16’ major axis, which is used here."
 Cr 165,118.040833,-38.533333,27,,,,NGC 2477,,Melotte 78,,,,
-Cr 166,118.792917,-24.254722,12,,,,NGC 2482,,,,,,
+Cr 166,118.8,-24.2583,12,,,,NGC 2482,,,,,,"Coordinates updated from Revised NGC (Steinicke, 2026)"
 Cr 167,118.766667,-17.709722,7,,,,--,,,Trumpler 8,,,
-Cr 168,118.825,-25.933333,5,,,,--,,,Trumpler 9,,,
+Cr 168,118.9125,-25.8883,6,,,,--,,,Trumpler 9,,Harvard 2,"Collinder 168: precessed coordinates from Collinder (1931) land on a nearby bright star, but the declination is off a bit.  More accurate coordinates from Cantat-Gaudin et al., 2020 are adopted here and tested visually.  Collinder and Lundmark in 1931 both estimated its dimensions as 6’ x 6’.  Collinder (p. B31, 1931) notes “Curious zig-zag arrangement.  Some bright and a small clustering of faint stars.”"
 Cr 169,119.06625,-30.064167,8,,,,NGC 2489,,Melotte 79,,,,
 Cr 170,120.007083,-10.769722,8,,,10.6,NGC 2506,,Melotte 80,,,,
 Cr 171,120.199167,-19.050556,8,,,,NGC 2509,,Melotte 81,,,,
@@ -206,7 +206,7 @@ Cr 204,132.83375,11.811944,29,,,,NGC 2682,Messier 67,Melotte 94,,,,
 Cr 205,135.133333,-48.985,5,,,5.6,--,,,,,,
 Cr 206,139.00625,-36.626944,9,,,,NGC 2818,,Melotte 96,,,,
 Cr 207,139.845417,-40.520278,2.3,,,3.2,NGC 2849,,,,,,
-Cr 208,141.8625,-56.9567,18,,,,IC 2488,,Melotte 97,,,,"Coordinates updated from Revised NGC (Steinicke, 2026)."
+Cr 208,141.8625,-56.9567,25,,,,IC 2488,,Melotte 97,,,,"Coordinates updated from Revised NGC (Steinicke, 2026).  Lundmark’s and Collinder’s agreeing estimates used here for major axis of angular size. Steinicke’s RNGC list diameter of 18’."
 Cr 209,142.620833,-52.913889,5,,,,NGC 2910,,,,,,
 Cr 210,143.295417,-53.395833,12,,,,NGC 2925,,,,,,
 Cr 211,145.047917,-50.320833,4,,,,NGC 2972,,,,,,
@@ -240,9 +240,9 @@ Cr 238,166.416666666667,-58.7333,50,1.25,75,,NGC 3532,,Melotte 103,,Caldwell 91,
 Cr 239,167.58,-60.248333,6,,,,NGC 3572b,,,,,,
 Cr 240,167.58,-60.248333,1,,,,NGC 3572a,,,,,,
 Cr 241,167.866667,-60.666667,6,,,,--,,,Trumpler 18,,,
-Cr 242,168.245833,-60.788889,4,,,,NGC 3590,,,,,,
+Cr 242,168.245416666667,-60.7889,5,1.25,100,,NGC 3590,,,,,,"Collinder 242: Coordinates updated from RNGC (Steinicke, 2026), which lists diameter of 2’.  Collinder (1931) has Lundmark estimating 4’ x 3’ at 95 deg, and Collinder with 5’ x 4’ at 100 degree position angle.  Lundmark’s estimates used here though it is a toss up visually which is better."
 Cr 243,168.779167,-57.55,10,,,,--,,,Trumpler 19,,,
-Cr 244,168.7775,-61.261111,2.5,,,,NGC 3603,,,,,,
+Cr 244,168.7775,-61.2611,4,,,,NGC 3603,,,,,,"Collinder 244: Coordinates and diameter updated from RNGC (Steinicke, 2026), which lists diameter of 4’.  Collinder (p. B34, 1931) lists estimates from himself and Lundmark at 3’ and Trumpler at 2’.  Generally, anything less than 4’ – 5’ arc minute estimates from the early 1900s plates and charts is unreliable, so, using Steinicke’s choice of 4’ here.  Hunt and Reffert confirm that the core diameter is quite small at around 2’ but the tidal radius is estimated to extend out to 27.5’, but that is not visually detectable.  The bright core is situated in the brightest part of Gum 38b."
 Cr 245,169.533333,-62.739167,15,,,20.5,IC 2714,,,,,,
 Cr 246,169.925,-63.483333,5,,,,--,,Melotte 105,,,,
 Cr 247,171.404583,-43.25,12,,,,NGC 3680,,Melotte 106,,,,
@@ -471,4 +471,3 @@ Cr 468 (364a),271.65,-27.466667,0.9,,,,--,,,,,,
 Cr 469 (370a),274.1375,-18.309444,2.6,,,,--,,,,,,
 Cr 470 (442a),328.35,47.266667,9,,,,IC 5146,,,,Caldwell 19,,Collinder 470: open cluster associated with the emission nebula IC 5146 aka the Cocoon Nebula.  Caldwell 19 refers to both objects together.
 Cr 471 (444a),331.775,72,130,,,,--,,,,,,
-Cr 69 H&R,83.81417628,9.88805505,115.7082636,,,,,,,,,,
