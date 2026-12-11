@@ -154,7 +154,7 @@
     "name": "Messier",
     "file": "Messier.csv",
     "description": "Messier catalog (Messier) (110 objects)",
-    "fields":["Name", "Coordinates", "Magnitude", "Diameter", "Common name", "NGC/IC", "PGC"],
+    "fields":["Name", "Coordinates", "Magnitude", "Diameter", "Common name", "NGC/IC"],
     "defaultSet": true,
     "visible": true
   },
