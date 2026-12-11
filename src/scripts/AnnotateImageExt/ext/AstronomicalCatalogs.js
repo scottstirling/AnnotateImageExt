@@ -1572,17 +1572,16 @@ var VizierCatalog = class extends CatalogWithMagnitudeFilters
       console.writeln( format( "<end><cbr>Removed %d duplicate objects.", duplicate ) );
    }
 
+  /* 
+   * The VizieR mirrors that the CDS lists with secure (HTTPS) access. The first
+   * one is the default server.
+   */
    static mirrors = [
-      { address:"https://vizier.cds.unistra.fr/"          , name:"VizieR at CDS: Strasbourg, France" },
-      { address:"http://vizier.nao.ac.jp/vizier/"         , name:"ADAC: Tokyo, Japan" },
-      { address:"http://vizier.hia.nrc.ca/vizier/"        , name:"CADC: Victoria, Canada" },
-      { address:"http://vizier.ast.cam.ac.uk/vizier/"     , name:"Cambridge: UK" },
-      { address:"https://vizier.iucaa.in/vizier/"         , name:"IUCAA: Pune, India" },
-      { address:"https://vizier.inasan.ru/vizier/"        , name:"INASAN: Moscow, Russia" },
-      { address:"http://vizier.china-vo.org/vizier/"      , name:"NAOC: Beijng, China" },
-      { address:"https://vizier.cfa.harvard.edu/vizier/"  , name:"CFA Harvard: Cambridge, USA" },
-      { address:"http://www.ukirt.hawaii.edu/vizier/"     , name:"JAC: Hilo, Hawaii, USA" },
-      { address:"http://vizier.idia.ac.za/vizier/"        , name:"IDIA: IDIA, South Africa" }
+      { address:"https://vizier.idia.ac.za/"       , name:"IDIA: IDIA, South Africa" },
+      { address:"https://vizier.cfa.harvard.edu/"  , name:"CFA Harvard: Cambridge, USA" },
+      { address:"https://vizier.cds.unistra.fr/"   , name:"VizieR at CDS: Strasbourg, France" },
+      { address:"https://vizier.iucaa.in/"         , name:"IUCAA: Pune, India" },
+      { address:"https://vizier.inasan.ru/"        , name:"INASAN: Moscow, Russia" }
    ];
 };
 
