@@ -8,9 +8,9 @@
     "fields": ["Name","Coordinates","Diameter"],
     "visible": false,
     "labelColor": "0x70ffffff",
-    "labelSize": 16,
+    "labelSize": 10,
     "lineColor": "0x70ffffff",
-    "lineWidth": 4
+    "lineWidth": 1
   },
   {
     "className": "CaldwellCatalog",
@@ -36,7 +36,9 @@
     "name": "Collinder",
     "file": "Collinder-Open-Clusters-1931-for-PixInsight.csv",
     "description": "Open Clusters (Collinder, 1931) (471 objects)",
-    "fields": ["Name","Coordinates", "Diameter"]
+    "fields": ["Name","Coordinates", "Diameter"],
+    "defaultSet": true,
+    "visible": true
   },
   {
     "className": "DBWCatalog",
@@ -56,9 +58,9 @@
     "defaultSet": true,
     "visible": false,
     "labelColor": "0xffa500ff",
-    "labelSize": 16,
+    "labelSize": 10,
     "lineColor": "0xffa500ff",
-    "lineWidth": 4
+    "lineWidth": 1
   },
   {
     "className": "FeSt1Catalog",
@@ -94,9 +96,9 @@
     "defaultSet": true,
     "visible": false,
     "labelColor": "0x55ff55ff",
-    "labelSize": 16,
+    "labelSize": 10,
     "lineColor": "0x55ff55ff",
-    "lineWidth": 4
+    "lineWidth": 1
   },
   {
     "className": "GumCatalog",
@@ -168,9 +170,9 @@
     "defaultSet": true,
     "visible": true,
     "labelColor": "0xffff00ff",
-    "labelSize": 16,
+    "labelSize": 10,
     "lineColor": "0xffff00ff",
-    "lineWidth": 4
+    "lineWidth": 1
   },
   {
     "className": "OpenNGCCatalog",
@@ -180,17 +182,19 @@
     "description": "OpenNGC and IC catalogs (13,308 objects)",
     "fields": ["Name", "Coordinates", "Diameter", "Common name" ],
     "defaultSet": true,
-     "visible": true
+    "visible": true
   },
   {
     "className": "RevisedNGCCatalog",
     "id": "RevisedNGC",
     "name": "Revised NGC-IC",
     "file": "Revised-NGC-IC-2026-Steinicke-for-PixInsight.csv",
-    "description": "Revised NGC and IC catalogs (Steinicke, 2026) (13,957 objects)",
+    "description": "Revised NGC and IC catalogs (Steinicke, 2026) (13,952 objects)",
     "fields": ["Name", "Coordinates", "Diameter", "S", "ID1" ],
     "defaultSet": true,
-     "visible": true
+    "visible": true,
+    "labelSize": 10,
+    "lineWidth": 1
   },
   {
     "className": "PaladiniHIICatalog",
@@ -214,7 +218,8 @@
     "name": "HASH PN 4.6 2026",
     "file": "HASH_PN_DB_4.6_True-Likely_and-newCandidates-MajD_gt_zero-09-28-2026-for-PixInsight.csv",
     "description": "HASH 4.6 Planetary Nebulae 2026 (HASH 4.6, 2026) (4,386 PN)",
-    "fields": ["Name", "Coordinates", "Diameter", "PNGId", "PNstat", "Common name"]
+    "fields": ["Name", "Coordinates", "Diameter", "PNGId", "PNstat", "Common name"],
+    "defaultSet": true
   },
   {
     "className": "RCWCatalog",
