@@ -6,20 +6,20 @@
 
 ### How to use it (updated: 12/11/2026)
 
-  1. If you previously installed from the update repository, this is no longer supported, so you should please remove the old repository reference: 
-    - Open Resources > Updates > Manage Repositories in PixInsight
-    - Delete the old repository URL (https://pixinsight.stirlingastrophoto.com/scripts/AnnotateImageExt/)
-  2. Download directly from GitHub:
-    - Grab the latest release ZIP from the Releases page
-    - Extract it to a permanent folder outside your PixInsight installation directory.
-  3. Enable unsigned scripts:
-    - Edit > Global Preferences > Security
-    - ensure `Allow execution of unsigned scripts` is checked.
-  4. Register the script:
-    - Open Script > Feature Scripts
-    - click Add
-    - select the extracted folder
-    - click Done.
+1. If you previously installed from the update repository, this is no longer supported, so you should please remove the old repository reference: 
+   - Open **Resources > Updates > Manage Repositories in PixInsight**
+   - Delete the old repository URL (https://pixinsight.stirlingastrophoto.com/scripts/AnnotateImageExt/)
+2. Download directly from GitHub:
+   - Download the latest release zip file from the Releases page
+   - Extract the zip file to a permanent folder outside your PixInsight installation directory.
+3. **Enable unsigned scripts:**
+   - **Edit > Global Preferences > Security**
+   - Ensure `Allow execution of unsigned scripts` is checked.
+4. **Register the script:**
+   - Open **Script > Feature Scripts**
+   - click `Add`
+   - Select the extracted folder
+   - click `Done`
 
 **All future updates, bug fixes, and catalog additions will be published exclusively here on GitHub. Thank you to everyone in the community who has used, tested, and supported.**
 
