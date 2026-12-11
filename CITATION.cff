@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software or its curated astronomical catalogs, please cite it using the metadata from this file."
+title: "AnnotateImageExt"
+abstract: "Extended deep-sky image annotation script and curated astronomical catalog datasets for astrophotography."
+authors:
+• family-names: "Stirling"
+given-names: "Scott"
+alias: "scottstirling"
+repository-code: "https://github.com/scottstirling/AnnotateImageExt"
+url: "https://github.com/scottstirling/AnnotateImageExt"
+license: MIT
+version: "1.x"
+date-released: "2026-12-11"
+keywords:
+• astrophotography
+• astronomy
+• astronomical-catalogs
+• plate-solving
+• wcs
+• deep-sky
+• pjsr
