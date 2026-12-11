@@ -3,19 +3,18 @@ message: "If you use this software or its curated astronomical catalogs, please 
 title: "AnnotateImageExt"
 abstract: "Extended deep-sky image annotation script and curated astronomical catalog datasets for astrophotography."
 authors:
-• family-names: "Stirling"
-given-names: "Scott"
-alias: "scottstirling"
+  - family-names: "Stirling"
+  given-names: "Scott"
 repository-code: "https://github.com/scottstirling/AnnotateImageExt"
 url: "https://github.com/scottstirling/AnnotateImageExt"
 license: MIT
 version: "1.6"
 date-released: "2026-11-01"
 keywords:
-• astrophotography
-• astronomy
-• astronomical-catalogs
-• plate-solving
-• wcs
-• deep-sky
-• pjsr
+  - astrophotography
+  - astronomy
+  - astronomical-catalogs
+  - plate-solving
+  - wcs
+  - deep-sky
+  - pjsr
