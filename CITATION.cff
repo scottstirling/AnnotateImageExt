@@ -4,7 +4,7 @@ title: "AnnotateImageExt"
 abstract: "Extended deep-sky image annotation script and curated astronomical catalog datasets for astrophotography."
 authors:
   - family-names: "Stirling"
-  given-names: "Scott"
+    given-names: "Scott"
 repository-code: "https://github.com/scottstirling/AnnotateImageExt"
 url: "https://github.com/scottstirling/AnnotateImageExt"
 license: MIT
