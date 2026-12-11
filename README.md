@@ -1,14 +1,29 @@
-<img width="1024" height="554" alt="Vera Rubin Virgo wide field annotated SGA2020 crop" src="https://github.com/user-attachments/assets/5e763442-e3b4-4498-98b2-da01815e1791" />
+<img alt="Vera Rubin Virgo wide field annotated SGA2020 crop" src="https://github.com/user-attachments/assets/5e763442-e3b4-4498-98b2-da01815e1791" />
 
 # AnnotateImageExt-ended with Features, Fixes and Catalogs
 ## Installation
-### PixInsight version required:  PixInsight 1.9.4, build 1695 (released 6/21/2026)
-### Repository URL:  https://pixinsight.stirlingastrophoto.com/scripts/AnnotateImageExt/
+### Minimum PixInsight version required:  PixInsight 1.9.4, build 1695 (released 6/21/2026)
 
-- In PixInsight menus, go to RESOURCES-->Updates-->Manage Repositories
-- Use the "Add" button to add the repository URL (including the slash at the end): https://pixinsight.stirlingastrophoto.com/scripts/AnnotateImageExt/
-- Go to RESOURCES-->Updates-->Check for Updates and download the update
-- Restart PixInsight to finish the installation
+### How to use it (updated: 12/11/2026)
+
+  1. If you previously installed from the update repository, this is no longer supported, so you should please remove the old repository reference: 
+    - Open Resources > Updates > Manage Repositories in PixInsight
+    - Delete the old repository URL (https://pixinsight.stirlingastrophoto.com/scripts/AnnotateImageExt/)
+  2. Download directly from GitHub:
+    - Grab the latest release ZIP from the Releases page
+    - Extract it to a permanent folder outside your PixInsight installation directory.
+  3. Enable unsigned scripts:
+    - Edit > Global Preferences > Security
+    - ensure `Allow execution of unsigned scripts` is checked.
+  4. Register the script:
+    - Open Script > Feature Scripts
+    - click Add
+    - select the extracted folder
+    - click Done.
+
+**All future updates, bug fixes, and catalog additions will be published exclusively here on GitHub. Thank you to everyone in the community who has used, tested, and supported.**
+
+### TODO: update the section below to better describe the history and current status.
 
 ## Introduction
 Before I go into what I've done with `AnnotateImageExt`, I want to recognize `AnnotateImage` as a great tool developed with extensive useful features by PixInsight user Andres del Pozo and lead engineer Juan Conejero of PixInsight, often in rapid response to PixInsight Forum user requests.  I am grateful to them and those who built and helped shaped the tool.  AnnotateImage out-of-the-box has a lot of cool features that more users should know about and try.  I will list a couple existing features that are worth it:
@@ -69,6 +84,7 @@ Many added, updated astronomy, astrophysics and astrophotography catalogs for Pi
 | **Paladini** | Paladini et al. (2003) | H II Regions | *A Radio Catalog of Galactic HII Regions for Applications from Decimeter to Millimeter Wavelengths*. |
 | **PGCC** | Planck Collaboration (2015) | Cold Clumps | *Planck 2015 Results. XXVIII. The Planck Catalogue of Galactic Cold Clumps*. |
 | **RCW** | Rogers, Campbell, & Whiteoak (1960) | Hα Emissions | *Catalog of Halpha Emission Regions in the Southern Milky Way*. |
+| **Revised NGC** | Steinicke (2026 version with edits) |  Latest version of Wolfgang Steinicke's [Revised NGC-IC](http://www.klima-luft.de/steinicke/ngcic/rev2000/Explan.htm) catalog compiled from contemporary and historical sources. |
 | **SDN** | Sandqvist (1977) | Dark Dust Clouds | *More Southern Dark Dust Clouds* (Follow-up to SL). |
 | **SFO** | Sugitani, Fukui, & Ogura (1991/1994) | Bright-Rimmed Clouds| Catalogs covering northern (1991) and southern (1994) hemispheres. |
 | **SGA2020** (w/magnitude filter) | Siena Galaxy Atlas 2020 (2023) | Galaxies | Nearby galaxies, derived from `PGC2003`, updated coordinates, `axisRatio`, D26 `diameter` and `posAngle` |
@@ -86,6 +102,7 @@ Many added, updated astronomy, astrophysics and astrophotography catalogs for Pi
 | **Asterisms Layer** | Various | Well-known, non-constellation patterns (e.g., Teapot, Winter Hexagon, Winter Triangle, Great Square). |
 | **Caldwell** | O'Meara (2002 Updates) | The classic list of 109 deep-sky objects with updated modern revisions. |
 | **OpenNGC** | Verga+ (2026 Updates) |  Open source version of the NGC-IC catalog compiled from contemporary and historical sources. |
+| **Revised NGC** | Steinicke (2026 version with edits) |  Latest version of Wolfgang Steinicke's [Revised NGC-IC](http://www.klima-luft.de/steinicke/ngcic/rev2000/Explan.htm) catalog compiled from contemporary and historical sources. |
 | **Stirling** | Stirling (2026) | Work-in-progress focused on **very large scale astro phenomena** `(major axis >= 3°)`. |
 
 #### H II Regions & Hα Emissions
@@ -121,7 +138,7 @@ Many added, updated astronomy, astrophysics and astrophotography catalogs for Pi
 | **Col** | Collinder (1931) | *On Structural Properties of Open Clusters and Their Spatial Distribution*. |
 | **Mel** | Melotte (1915) | *A Catalogue of Star Clusters shown on Franklin-Adams Chart Plates* with updated coordinates. |
 | **MWSC** | Kharchenko et al. (2013) | *Global Survey of Star Clusters in the Milky Way II*. Includes all known open clusters with ID/Common Name. |
-| [**NamedStars**](https://iau.org) | IAU (Updated to 2026) | PixInsight's NamedStars.csv catalog updated with official IAU name changes (no new stars added) from the past decade or so. |
+| [**NamedStars**](https://iau.org) | IAU (Updated to 2026) | PixInsight 1.9.4's NamedStars.csv catalog updated with official IAU name changes from the past decade or so. |
 
 #### Diffuse Nebulae & Supernova Remnants
 
@@ -137,11 +154,11 @@ Many added, updated astronomy, astrophysics and astrophotography catalogs for Pi
 | :--- | :--- | :--- |
 | **HASH PN 4.6 2026** | Parker, Bojičić, & Frew (2016) | *HASH: the Hong Kong/AAO/Strasbourg Hα planetary nebula database. Journal of Physics: Conference Series, 728(3), 032008. DOI: 10.1088/1742-6596/728/3/032008*. **AnnotateImageExt** currently contains annotation data for 4,316 `True`, `Likely` and `New candidate` planetary nebulae with `MajDiam > 0` |
 
-#### External Galaxies
+#### Galaxies
 
 | Catalog / Layer | Author(s) & Year | Description |
 | :--- | :--- | :--- |
-| **SGA2020** (w/magnitude filter) | Siena Galaxy Atlas 2020 (2023) | 383,620 **nearby galaxies**, subset derived from `PGC2003` with updated coordinates, `axisRatio`, D26 `diameter` and `posAngle` measurements. **NOTE: Andromeda Galaxy, LMC, SMC were excluded from SGA 2020 in the criteria for data requirements.** A more comprehensive **SGA 2025** is expected in the next year or so. |
+| **SGA2020** (w/magnitude filter) | Siena Galaxy Atlas 2020 (2023) | 383,620 **nearby galaxies**, subset derived from `PGC2003` with updated coordinates, `axis ratio`, `D26 magnitude diameter` and `position angle` measurements. **NOTE: Andromeda Galaxy, LMC, SMC and a smattering of other galaxies were excluded from SGA 2020 due to that project's own data criteria requirements.** A more comprehensive **SGA 2025** is expected in the next year or so. |
 
 #### Update outdated and obsolete Vizier Catalogs
 

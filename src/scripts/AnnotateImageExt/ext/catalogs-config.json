@@ -173,16 +173,6 @@
     "lineWidth": 4
   },
   {
-    "className": "NGCICCatalog",
-    "id": "NGC-IC",
-    "name": "NGC-IC",
-    "file": "NGC-IC.csv",
-    "description": "NGC and IC catalogs (9,933 objects)",
-    "fields": ["Name", "Coordinates", "Magnitude", "Diameter", "Common name", "PGC", "PGC2", "Messier"],
-    "defaultSet": true,
-     "visible": true
-  },
-  {
     "className": "OpenNGCCatalog",
     "id": "OpenNGC",
     "name": "Open NGC-IC",

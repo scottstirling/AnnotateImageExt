@@ -122,13 +122,13 @@ Cr 120,103.799583,17.988611,5,,,,NGC 2304,,Melotte 55,,,,
 Cr 121,103.55,-24.633333,50,,,,--,,,,,,
 Cr 122,104.015,-7.174444,3,,,6.2,NGC 2309,,Melotte 56,,,,
 Cr 123,104.447917,-4.611389,6,,,7.1,NGC 2311,,,,,,
-Cr 124,105.67625,-8.390556,16,,,,NGC 2323,Messier 50,Melotte 58,,,,
+Cr 124,105.699166666667,-8.3758,16,,,,NGC 2323,Messier 50,Melotte 58,,,,"Collinder 124: Coordinates updated from Revised NGC (Steinicke, 2026)."
 Cr 125,106.032917,1.044722,7,,,,NGC 2324,,Melotte 59,,,,
 Cr 126,106.749167,27.261667,18,,,,NGC 2331,,,,,,
 Cr 127,106.70625,-10.028611,12,,,,NGC 2335,,Melotte 60,,,,
-Cr 128,107.028333,-10.616944,6,,,,NGC 2343,,,,,,
-Cr 129,107.078333,-13.193889,12,,,,NGC 2345,,Melotte 61,,,,
-Cr 130,108.62625,-10.265833,20,,,,NGC 2353,,Melotte 62,,,,
+Cr 128,107.027916666667,-10.6167,6,,,,NGC 2343,,,,,,"Collinder 128: Coordinates updated from Revised NGC (Steinicke, 2026)."
+Cr 129,107.077916666667,-13.1936,12,,,,NGC 2345,,Melotte 61,,,,"Collinder 129: Coordinates updated from Revised NGC (Steinicke, 2026)."
+Cr 130,108.62625,-10.2658,20,,,,NGC 2353,,Melotte 62,,,,"Collinder 130: Coordinates updated from Revised NGC (Steinicke, 2026)."
 Cr 131,108.56375,-25.6925,20,,,18.2,NGC 2354,,,,,,
 Cr 132,108.6,-31.166667,95,,,160,--,,,,,,
 Cr 133,109.247083,13.749722,9,,,7,NGC 2355,,Melotte 63,,,,
@@ -464,8 +464,8 @@ Cr 461,359.600833,61.208333,18,1.2,180,,NGC 7790,,,,,,"Collinder 461: Same coord
 Cr 462,9.89875,61.094444,5,,,9.5,NGC 189,,,,,,Collinder 462:  RNGC coordinates and diameter (5’).  SIMBAD (11/2026) 9.5’ x 9.5’ per 2020A&A...633A..99C.  Collinder (1931) only lists Lundmark dimensions of 4’ x 4’.
 Cr 463 (20a),27.0308,71.7381,73,1.60714285714286,95,73,--,,,,,,"Collinder 463: updated coordinates from SIMBAD (11/2026), 57’ diameter from Archinal and Hynes (2003). SIMBAD lists optical diameter of 73’ from 2020A&A...633A..99C.  Collinder (1931) only has Lundmark values: 45’ x 28’ at 95 degree angle. Visually testing, the broader 73’ diameter encompasses the concentration of stars here more than 57’ or smaller does, and Lundmark’s axis ratio value and elongation angle are a reasonably good fit to complement that."
 Cr 464 (60a),78.1625,73.97472,180,3,80,--,--,,,,,,"Collinder 464 coordinate conversion to (80.5, +73) does not map well to current location.  SIMBAD coordinates adopted here from ingested reference 2014A&A...564A..79D.  No angular size details available in SIMBAD.  Only Lundmark’s measurements are included in Collinder (1931) for this object, with 180’ x 60’ at 60 degree angle.  Archinal and Hynes list diameter of 120’ (p. 55, Table 4.1, 2003).  Centered on BN Camelopardalis (HD 32650).  Recent Gaia based studies (Hunt & Reffert, 2024) have shown this object to be an asterism of unrelated stars at various distances and velocities, not a true cluster."
-Cr 465 (127a),106.8,-10.616667,9,,,,--,,,,,,
-Cr 466 (127b),106.825,-10.816667,4,,,,--,,,,,,
+Cr 465 (127a),106.71,-10.52,10,1.25,10,--,--,,,,,,"Collinder 465: updated coordinates from SIMBAD (12/2026), which carries the note “asterism” and lists no angular dimensions.  Only Lundmark estimates listed in Collinder’s catalog, which are 10’ x 8’ at 10 degrees."
+Cr 466 (127b),106.7333,-10.715,5,1.66666666666667,25,4,--,,,,,,"Collinder 466: updated coordinates from SIMBAD (12/2026), which lists angular dimensions of 4’ x 4’.  Only Lundmark estimates listed in Collinder’s catalog, which are 5’ x 3’ at 25 degrees."
 Cr 467 (156a),114.6179,-10.6981,6.4,,,,--,,Melotte 72,,,,"Collinder 467 is Melotte 72, researched and argued in Archinal and Hynes (p. 146, 2003).  Collinder listed Cr 156 as Melotte 72 and listed Cr 457 as (156a), indicating proximity to Cr 156. Size: 2’ x 2’ (Lundmark) and 3’ x 3’ (Collinder). Melotte sized it at 5’ diameter.  SIMBAD sizes it at 6.4’ x 6.4’ per 2020A&A...633A..99C.  Coordinates and diameter accepted from SIMBAD here."
 Cr 468 (364a),271.65,-27.466667,0.9,,,,--,,,,,,
 Cr 469 (370a),274.1375,-18.309444,2.6,,,,--,,,,,,
