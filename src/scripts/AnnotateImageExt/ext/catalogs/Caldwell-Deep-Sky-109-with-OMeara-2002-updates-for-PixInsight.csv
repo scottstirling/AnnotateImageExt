@@ -69,7 +69,7 @@ C 67,41.575,-30.2833,9.8,,,9.2,galaxy,NGC 1097,,,,,,O’Meara gives dimensions o
 C 68,285.475,-36.95,1.3,,,9.5,reflection nebula,NGC 6729,,,R Coronae Australis Nebula,,,O’Meara and Steinicke list the type as combination emission and reflection nebula.
 C 69,258.4354,-37.1032,6.5,3.45833333333333,106,9.6,planetary nebula,NGC 6302,,,Bug Nebula,Butterfly Nebula,,O’Meara gives dimensions of 83” x 24” but no position angle.  Coordinates and angular dimensions updated from HASH 4.6 (11/2026).  Position angle measured by author from astrobin images.
 C 70,13.725,-37.6833,20,,,7.2,galaxy,NGC 300,,,Southern Pinwheel,,,O’Meara gives dimensions of 20’ x 13’ but no position angle.  Steinicke RNGC 2026 gives a position angle of 111 degrees.
-C 71,118.075,-38.55,20,,,5.8,open cluster,NGC 2477,Mel 78,Cr 165,,,,
+C 71,118.041666666667,-38.53,20,,,5.8,open cluster,NGC 2477,Mel 78,Cr 165,,,,"Coordinates updated from RNGC (Steinicke, 2026), which lists diameter of 20’."
 C 72,3.725,-39.1833,34,,,7.5,galaxy,NGC 55,,,String of Pearls,,,O’Meara gives dimensions of 34’ x 6.3’ but no position angle.  Steinicke RNGC 2026 gives a position angle of 108 degrees.
 C 73,78.52625,-40.0467,12,,,7.1,globular cluster,NGC 1851,Mel 30,,,,,"Coordinates updated from RNGC (Steinicke, 2026), which also lists diameter of 12’. Melotte’s estimate was 8’."
 C 74,151.7575,-40.4361,0.8,1.43333333333333,131,9.2,planetary nebula,NGC 3132,,,Southern Ring Nebula,Eight-Burst Nebula,,"Coordinates updated from RNGC (Steinicke, 2026), which lists diameter of 1.47’ vs O’Meara’s 84” x 53”.  HASH 4.6 lists position angle as 131 degrees (2008 citation) and angular dimensions of 86” x 60”."

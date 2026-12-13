@@ -293,7 +293,8 @@ This project has made use of the Integrated Nebula Catalog and HII region compil
 
 ### Astrophotographers
 
-These astrophotographers helped with images for testing and demonstrating annotations, particularly planetary nebulae and Ced 211 (aka R Aqr):
+Thank you to fellow astrophotographers whose helped with images for testing and demonstrating annotations, particularly planetary nebulae such as Ced 211 (aka R Aquarii):
 
   - Goodhew, Peter: https://www.astrobin.com/users/PeterGoodhew/
   - Post, MJ: https://www.astrobin.com/users/M.J./
+  - Promper, Wolfgang: https://www.astrobin.com/users/Wolfgang-Promper/
