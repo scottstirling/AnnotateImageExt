@@ -289,12 +289,13 @@ This project has made use of the **Revised New General Catalogue and Index Catal
 
 This project has made use of the Integrated Nebula Catalog and HII region compilations hosted at [GalaxyMap.org](https://galaxymap.org), created and maintained by Kevin Jardine. Materials are utilized in accordance with the Creative Commons Attribution 4.0 International license.
 
-  - Jardine, K. (2013). **An Integrated Nebula Catalog**. Galaxy Map. Available from: http://galaxymap.org/drupal/node/216
+  - Jardine, K. (2013). **An Integrated Nebula Catalog**. Galaxy Map. Formerly, until the global PHP critical security issues in Fall, 2026, available from: http://galaxymap.org/drupal/node/216
 
 ### Astrophotographers
 
-Thank you to fellow astrophotographers whose helped with images for testing and demonstrating annotations, particularly planetary nebulae such as Ced 211 (aka R Aquarii):
+Thank you to fellow astrophotographers who helped with images for testing and demonstrating annotations, particularly planetary nebulae such as Ced 211 (aka R Aquarii), and special thanks to Paul Puntin on Astrobin for his collaboration in testing and sharing ideas and information.
 
   - Goodhew, Peter: https://www.astrobin.com/users/PeterGoodhew/
   - Post, MJ: https://www.astrobin.com/users/M.J./
   - Promper, Wolfgang: https://www.astrobin.com/users/Wolfgang-Promper/
+  - Puntin, Paul: https://www.astrobin.com/users/Paul.Puntin/
