@@ -528,7 +528,7 @@ GMN 41,110.932666666667,-30.5514166666667,539.14,GMN,,,,,,
 RCW 18,119.831875,-33.8671666666667,1,RCW,,,18,,,
 Sh 2-312,134.795833333333,-25.6831388888889,720,Sharpless,312,,,,,
 Gum 10,124.050875,-35.5746388888889,25,Gum,,10,19,,,
-Gum 11,125.197625,-36.2171944444444,2,Gum,,11,20,,,
+Gum 11,125.2304,-36.2231,3,Gum,,11,20,1.5,120,"Gum 11: Coordinates updated from “A catalogue of integrated Hα fluxes for 1258 Galactic planetary nebulae,” by Frew et al., (2013MNRAS.431....2F). Angular diameter and position angle updated by the author after visual testing."
 GMN 42,103.108,-45.4281666666667,1083.78,GMN,,,,,,
 RCW 21,127.743041666667,-38.3783055555556,1,RCW,,,21,,,
 RCW 22,138.962375,-31.4366111111111,45,RCW,,,22,,,
