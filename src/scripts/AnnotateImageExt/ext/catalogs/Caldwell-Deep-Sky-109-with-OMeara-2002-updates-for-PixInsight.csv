@@ -62,7 +62,7 @@ C 60,180.475,-18.8667,11.2,,,10.5,galaxy,NGC 4038,,,The Antennae (NW),,,O’Mear
 C 61,180.475,-18.8833,9.8,,,11.2,galaxy,NGC 4039,,,The Antennae (SE),,,O’Meara gives dimensions of 9.8’ x 4.5’ but no position angle.
 C 62,11.775,-20.7667,22,,,8.9,galaxy,NGC 247,,,Milkweed Seed Galaxy,,,O’Meara gives dimensions of 22.2’ x 6.7’ but no position angle.
 C 63,337.4106,-20.8371,16.1666666666667,1.31972789115646,125,6,planetary nebula,NGC 7293,,,Helix Nebula,Sunflower Nebula,,O’Meara gives dimensions of 12’ x 10’ but no position angle.  Coordinates and angular dimensions updated from HASH 4.6 (11/2026).  Modern images including the Ha outer shell extend much further in angular size.
-C 64,109.7,-24.95,6,,,4.1,open cluster,NGC 2362,Mel 65,Cr 136,Northern Jewel Box,Tau Canis Majoris Cluster,,
+C 64,109.6725,-24.9542,6,,,4.1,open cluster,NGC 2362,Mel 65,Cr 136,Northern Jewel Box,tau Canis Majoris Cluster,,"Coordinates updated from RNGC (Steinicke, 2026)."
 C 65,11.8879166666667,-25.2875,25.8,,,7.1,galaxy,NGC 253,,,Great Sculptor Galaxy,Silver Coin,,O’Meara gives dimensions of 25.8’ x 5.9’ but no position angle. Steinicke RNGC 2026 gives a position angle of 52 degrees and 29’ x 6.8’ dimensions.  Coordinates updated from Steinicke RNGC 2026.
 C 66,219.9,-26.5333,4.3,,,10.2,globular cluster,NGC 5694,,,,,,
 C 67,41.575,-30.2833,9.8,,,9.2,galaxy,NGC 1097,,,,,,O’Meara gives dimensions of 9.8’ x 6.1’ but no position angle.  Steinicke RNGC 2026 gives a position angle of 130 degrees.

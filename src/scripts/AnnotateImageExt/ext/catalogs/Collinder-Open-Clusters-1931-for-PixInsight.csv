@@ -129,13 +129,13 @@ Cr 127,106.70625,-10.028611,12,,,,NGC 2335,,Melotte 60,,,,
 Cr 128,107.027916666667,-10.6167,6,,,,NGC 2343,,,,,,"Collinder 128: Coordinates updated from Revised NGC (Steinicke, 2026)."
 Cr 129,107.077916666667,-13.1936,12,,,,NGC 2345,,Melotte 61,,,,"Collinder 129: Coordinates updated from Revised NGC (Steinicke, 2026)."
 Cr 130,108.62625,-10.2658,20,,,,NGC 2353,,Melotte 62,,,,"Collinder 130: Coordinates updated from Revised NGC (Steinicke, 2026)."
-Cr 131,108.56375,-25.6925,20,,,18.2,NGC 2354,,,,,,
+Cr 131,108.541666666667,-25.69,20,,,18.2,NGC 2354,,,,,,"Collinder 131: Coordinates updated from Revised NGC (Steinicke, 2026), which lists diameter of 18’.  Lundmark estimated 20’ x 20’ and Collinder 15’ x 15’.  Trumpler is quoted in Collinder’s notes (p. B30, 1931) for a diameter of 20’ (and notes Lundmark for 19’ though the catalog entry is as mentioned, 20’), and notes “Lk: a pretty good object.  May be faint because of dark area in the center.”"
 Cr 132,108.6,-31.166667,95,,,160,--,,,,,,
 Cr 133,109.247083,13.749722,9,,,7,NGC 2355,,Melotte 63,,,,
 Cr 134,109.429583,-15.641389,12,,,,NGC 2360,,Melotte 64,,,,
 Cr 135,109.325,-36.833333,50,,,136,--,,,,,,
-Cr 136,109.672917,-24.954167,8,,,,NGC 2362,,Melotte 65,,,,
-Cr 137,110.01875,-21.884167,3.5,,,,NGC 2367,,,,,,
+Cr 136,109.6725,-24.9542,20,,,104,NGC 2362,,Melotte 65,,Caldwell 64,Northern Jewel Box,"Collinder 136: Coordinates updated from Revised NGC (Steinicke, 2026), which lists diameter of 6’, which Melotte did as well.  Collinder’s notes (p. B30, 1931) contradict his catalog entry records (p. B8, 1931) significantly, which seems likely a transcription error in the catalog (rather than the notes in this case).  The catalog estimates for Collinder 136 refer to NGC 2362, the correct designation, but give angular dimensions of 20’ x 20’ for Lundmark and 17’ x 15’ for Collinder and both classify it as type mu Normae.  His notes list diameters from Bailey, Melotte and the rest, ranging from 4’ to 7’ – nowhere close to 17’ or 20’. The notes also indicate that this object “Contains 30 Can. Maj.” and also that “The older estimates have only included the core, but the cl[uster] may be given a wider limit. Tau Canis Majoris is probably a member.”  Yet, tau Canis Majoris and 30 Canis Majoris appear to be the same star, just different designations for (Bayer vs Flamsteed, both referring to HD 57061).  Melotte noted in his catalog years earlier, “A curious cluster.  Falls on tau Canis Majoris.” (p. 181, 1915).  After reviewing the other metrics in the catalog records and nearby records for any obvious transcript error, I have fallen back to accepting that Collinder meant to give the broader diameters as his and Lundmark’s final estimates and just did not update the diameters in the first line of this object’s note.  Lastly, modern analysis (cf. 2022A&A...664A..66M) of the cluster using Gaia 3 data has resulted in SIMBAD’s entry for NGC 2362 listing an angular diameter of 104’, more than 1.5 degrees!  So, Collinder’s estimate seems prescient and is adopted here for visual annotation after testing."
+Cr 137,110.025,-21.8817,5,,,,NGC 2367,,,,,,"Coordinates updated from Revised NGC (Steinicke, 2026), which lists diameter of 5’, which Lundmark estimated as well in 1931, with a minor axis of 2’ at a position angle of 10 degrees, versus Collinder’s estimate of 4’ x 3’ at 0 degrees. After testing and reviewing in Hunt and Reffert (2024), RNGC major and minor axis of 5’ fits visually just as well."
 Cr 138,110.27625,-10.371667,5,,,,NGC 2368,,,,,,
 Cr 139,110.98375,-13.263333,19,,,,NGC 2374,,,,,,
 Cr 140,110.975,-32.2,42,,,68.2,--,,,,,,
@@ -143,8 +143,8 @@ Cr 141,111.16625,-20.9475,5,,,,NGC 2383,,,,,,
 Cr 142,111.299167,-21.023333,2.5,,,,NGC 2384a,,,,,,
 Cr 143,111.299167,-21.023333,1,,,,NGC 2384b,,,,,,
 Cr 144,111.80375,13.608056,12,,,14,NGC 2395,,,,,,
-Cr 145,111.525,-24.3,6,,,,--,,,Trumpler 6,,,
-Cr 146,111.825,-24.033333,5,,,,--,,,Trumpler 7,,,
+Cr 145,111.608,-24.19,7.5,,,,--,,,Trumpler 6,,,"Collinder 145: Coordinates updated from Kharchenko et al. (2013A&A...558A..53K), since there is no NGC reference for this object.  SIMBAD lists no angular dimensions for it as of 12/2026.  Lundmark’s diameter estimate of 7.5’ from Collinder’s catalog (p. B8) adopted here after visual testing. Collnder and Lundmark noted slight elongation at different angles but the estimates seem arbitrary in visual testing so just drawing a circle."
+Cr 146,111.85,-23.948,7.9,,,7.9,--,,,Trumpler 7,,,"Collinder 146: Coordinates and angular dimensions updated from Cantat-Gaudin, T. and Anders, F. (2020A&A...633A..99C), as there is no NGC reference for this object.  Collnder and Lundmark noted slight elongation at different angles but the estimates seem arbitrary in visual testing so just drawing a circle."
 Cr 147,111.595833,-47.666667,10,,,10.6,--,,Melotte 66,,,,
 Cr 148,112.012083,-11.719722,10,,,,NGC 2396,,,,,,
 Cr 149,112.351667,-13.966111,2,,,,NGC 2401,,,,,,
@@ -189,7 +189,7 @@ Cr 187,126.05,-29.15,7,,,,--,,,,,,
 Cr 188,129.312083,-29.950278,11,,,10.4,NGC 2627,,Melotte 87,,,,
 Cr 189,130.1,19.67,120,,,118.2,NGC 2632,Messier 44,Melotte 88,,,Praesepe,"Collinder 189: Melotte’s (1915) diameter of 120’ derived from his note (in British idiom): “Extends over a field quite 2 degrees square.” Collinder interprets Mel 88’s description as 120’ in his own notes (p. B32, 1931), but himself measures 80’, quotes Trumpler for 90’, Raab for 160’ and Lundmark for 100’ (but in the catalogue entry Lundmark’s value is 95’), Bailey for 60’; quite a range, uncertain angular size between 60 to 160 arc minutes.  RNGC (Steinicke, 2026) lists 70’.  Archinal and Hynes (2003) list 70’.  SIMBAD lists 118.2’ from 2020A&A...633A..99C.  Coordinates updated from Revised NGC (Steinicke, 2026).  TODO: test diameter in image annotation."
 Cr 190,129.608333,-34.771667,3,,,6.8,NGC 2635,,Melotte 89,,,,
-Cr 191,130.075,-52.9167,60,,,,IC 2391,,,,Caldwell 85,Omicron Velorum Cluster,"Collinder 191: Coordinates updated from Revised NGC (Steinicke, 2026), which lists diameter at 60’."
+Cr 191,130.075,-52.9167,60,,,,IC 2391,,,,Caldwell 85,omicron Velorum Cluster,"Collinder 191: Coordinates updated from Revised NGC (Steinicke, 2026), which lists diameter at 60’."
 Cr 192,130.629167,-48.108333,7,,,25.1,IC 2395,,,,,,
 Cr 193,130.658333,-47.200556,4,,,,NGC 2660,,Melotte 92,,,,
 Cr 194,130.6375,-45.000556,2.7,,,,NGC 2659,,Melotte 91,,,,
